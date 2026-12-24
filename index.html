@@ -1,110 +1,57 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
-
-    <link rel="stylesheet" href="style.css" >
-
-    <style>
-     /* Set height of the grid so .sidenav can be 100% (adjust if needed) */
-     .row.content {height: 1500px}
-     /* Set gray background color and 100% height */
-     .sidenav {
-         /* background-color: #f1f1f1; */
-         height: 100%;
-     }
-     /* Set black background color, white text and some padding */
-     footer {
-         /* background-color: #555; */
-         color: white;
-         padding: 15px;
-     }
-     /* On small screens, set height to 'auto' for sidenav and grid */
-     @media screen and (max-width: 767px) {
-         .sidenav {
-             height: auto;
-             padding: 15px;
-         }
-         .row.content {height: auto;}
-     }
-
-     body {
-         background-color: white
-     }
-    </style>
-
-    </style>
-    <script type="text/javascript">
-     if (screen.width <= 699) {
-         document.location = "index_mobile.html";
-     }
-    </script>
-
-    <script type="text/javascript">
-     // place your images in this array
-     var random_images_array = ['media/*.jpg'];
-     function getRandomImage(imgAr, path) {
-         path = path || 'images/'; // default path here
-         var num = Math.floor( Math.random() * imgAr.length );
-         var img = imgAr[ num ];
-         var imgStr = '<img src="' + path + img + '" alt = "">';
-         document.write(imgStr); document.close();
-     }
-
-    </script>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Paolo Mentasti</title>
-    <!-- link to the favicon image -->
-    <link rel="icon"
-          type="image/png"
-          href="resources/amphora.png">
+    <link rel="icon" type="image/png" href="resources/amphora.png">
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
+    <header class="mobile-header">
+      <div class="mobile-header-bar">
+        <a class="mobile-brand" href="index.html"><s>Paolo Mentasti</s></a>
+        <button type="button" class="mobile-menu-btn" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation">
+          <span>Menu</span>
+          <span class="mobile-menu-icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+      <nav id="mobile-nav" class="mobile-drawer" data-nav-drawer aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="immigration.html">Immigration Forms</a></li>
+          <li><a href="heaven.html">Heaven is under our feet as well as over our heads</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cv.html">cv</a></li>
+        </ul>
+      </nav>
+    </header>
 
-<div class="container-fluid">
-  <div class="row content">
-      <!-- navbar start -->
-    <div class="col-sm-2 sidenav">
+    <div class="site-shell">
+      <aside class="sidebar">
+        <nav aria-label="Main navigation">
+          <a class="site-title" href="index.html"><s>Paolo Mentasti</s></a>
+          <ul class="nav-list">
+            <li><a href="immigration.html">Immigration Forms</a></li>
+            <li><a href="heaven.html">Heaven is under our feet as well as over our heads</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cv.html">cv</a></li>
+          </ul>
+        </nav>
+      </aside>
 
-        <div id="nav">
-            <a id="navbartitle" href="index.html"><s>Paolo Mentasti</s></a>
-            <p> </p>
-            <p> </p>
-            <ul>
-                <li><a id="navb" href="immigration.html">Immigration Forms</a></li>
-                <li><a id="navb" href="heaven.html">Heaven is under our feet as well as over our heads</a></li>
-                <li><a id="navb" href="about.html">About</a></li>
-                <li><a id="navb" href="contact.html">Contact</a></li>
-                <li><a id="navb" href="cv.html">cv</a></li>
-            </ul>
+      <main class="main-content">
+        <div class="home-hero">
+          <img class="artwork-img" src="ice/we have one enemy and that is ice 01.jpg" alt="We have one enemy and that is ice" decoding="async">
+          <p class="site-credit">
+            Website by <a href="https://www.mentasti.net" target="_blank" rel="noopener">Julian Mentasti Meza</a>
+          </p>
         </div>
-
-    </div>
-    <!-- navbar end -->
-
-    <!-- body start -->
-
-    <div class="col-sm-10">
-      <br>
-      <img src="ice/we have one enemy and that is ice 01.jpg">
-      <br>
-       <div class="col-sm-4">
-      Website by <a id="navb" href="https://www.mentasti.net">Julian Mentasti Meza</a>
+      </main>
     </div>
 
-    <!-- body end -->
-</div>
-</div>
-
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+    <script src="popcorn.js"></script>
+    <script src="site.js"></script>
   </body>
 </html>

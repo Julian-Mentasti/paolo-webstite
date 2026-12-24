@@ -1,56 +1,833 @@
-div#nav {
-    width: 200px;
-    float: left;
-    text-align: left;
-    position: fixed;
-    left: 40px;
-    top: 20px;
-    font-size: large;
-    color: 1b8172;
-    line-height: 130%;
+/* ==========================================================================
+   Paolo Mentasti — Portfolio Stylesheet
+   Minimalist gallery aesthetic, procedural seamless popcorn ceiling texture,
+   static arrow-driven carousels, unified responsive desktop & mobile layout.
+   ========================================================================== */
+
+:root {
+  --bg-plaster: #efeee9;
+  --text-main: #1c1c1a;
+  --text-muted: #575650;
+  --border-subtle: rgba(28, 28, 26, 0.14);
+  --surface-translucent: rgba(239, 238, 233, 0.9);
+  --sidebar-width: 240px;
+  --header-height: 56px;
 }
 
-ul#subsection {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    margin-left: 20px;
-    font-size: 90%;
-}
-a#navb {
-    text-decoration:none;
-    color: inherit;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-a#subnavb {
-    text-decoration:none;
-    color: inherit;
-}
-
-a#subnavb:visited {
-    text-decoration: line-through;
-}
-
-a#navbartitle {
-    text-decoration:none;
-    color: inherit;
-    font-size: 120%;
-    margin-bottom: 5px;
-}
-
-
-ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-    font-family: "Times New Roman", Times, serif;
-    background-image: url('resources/IMG-9677.jpg');
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-main);
+  background-color: var(--bg-plaster);
+  overflow-x: clip;
 }
 
-  
+/* Procedurally generated seamless dual-layer popcorn ceiling */
+html.has-popcorn body {
+  background-image: var(--popcorn-bg);
+  background-repeat: repeat, repeat;
+  background-size: 293px 293px, 384px 384px;
+  background-position: 0 0, 0 0;
+}
 
-  
+body.lightbox-open {
+  overflow: hidden;
+}
 
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  opacity: 0.65;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ==========================================================================
+   Site Shell & Navigation
+   ========================================================================== */
+
+.site-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Desktop Left Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--sidebar-width);
+  height: 100vh;
+  padding: 28px 24px 28px 36px;
+  overflow-y: auto;
+  z-index: 20;
+}
+
+.site-title {
+  display: inline-block;
+  font-size: 1.35rem;
+  line-height: 1.25;
+  text-decoration: none;
+  margin-bottom: 24px;
+  letter-spacing: 0.01em;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 1.05rem;
+  line-height: 1.32;
+}
+
+.nav-list a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.nav-list a:hover {
+  opacity: 0.6;
+}
+
+.nav-sublist {
+  margin: 4px 0 6px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.94rem;
+}
+
+.nav-sublist a.is-active {
+  text-decoration: line-through;
+}
+
+/* Mobile Header (hidden on desktop) */
+.mobile-header {
+  display: none;
+}
+
+.mobile-section-bar {
+  display: none;
+}
+
+/* Main Content Area */
+.main-content {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  padding: 28px 44px 72px 36px;
+  max-width: calc(var(--sidebar-width) + 1120px);
+  width: 100%;
+}
+
+/* ==========================================================================
+   Home Page
+   ========================================================================== */
+
+.home-hero {
+  max-width: 960px;
+}
+
+.home-hero img {
+  width: 100%;
+  height: auto;
+}
+
+.site-credit {
+  margin-top: 18px;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+}
+
+.site-credit a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* ==========================================================================
+   Gallery & Artwork Layout (Heaven / Immigration Forms)
+   ========================================================================== */
+
+.gallery-section-anchor {
+  scroll-margin-top: 24px;
+}
+
+.artwork-list {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+
+/* Side-by-side artwork + caption (Immigration Forms, Sacred Porcelainized Offerings) */
+.artwork-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(220px, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.artwork-row--narrow {
+  grid-template-columns: minmax(0, 1.05fr) minmax(260px, 1fr);
+}
+
+/* Stacked large-image artwork (Heaven is under our feet...) */
+.artwork-row--stacked {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 860px;
+  gap: 14px;
+}
+
+.artwork-caption {
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: var(--text-main);
+}
+
+.artwork-caption p {
+  margin: 0 0 0.85em;
+}
+
+.artwork-caption p:last-child {
+  margin-bottom: 0;
+}
+
+.artwork-title {
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.artwork-medium {
+  margin-bottom: 12px;
+}
+
+.artwork-links {
+  margin-top: 8px;
+}
+
+.artwork-thanks {
+  margin-top: 32px;
+  font-style: italic;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+/* Single (non-carousel) artwork image */
+.artwork-single {
+  width: 100%;
+}
+
+.artwork-single .artwork-img {
+  width: 100%;
+  max-height: 76vh;
+  object-fit: contain;
+  object-position: left top;
+}
+
+.artwork-img {
+  cursor: zoom-in;
+}
+
+/* ==========================================================================
+   Static Arrow-Driven Carousel
+   ========================================================================== */
+
+.artwork-carousel {
+  width: 100%;
+  outline: none;
+}
+
+.carousel-viewport {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  /* Fixed aspect ratio prevents layout jumps between slides */
+  aspect-ratio: 4 / 3;
+  max-height: 74vh;
+  touch-action: pan-y;
+}
+
+.artwork-carousel--portrait .carousel-viewport {
+  aspect-ratio: 3 / 4;
+  max-height: 78vh;
+}
+
+.artwork-carousel--wide .carousel-viewport {
+  aspect-ratio: 3 / 2;
+  max-height: 74vh;
+}
+
+.carousel-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.34s cubic-bezier(0.25, 0.8, 0.25, 1);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track {
+    transition: none;
+  }
+}
+
+.carousel-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.artwork-row--stacked .carousel-slide {
+  justify-content: flex-start;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.carousel-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.carousel-btn {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  color: var(--text-main);
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 6px 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.carousel-btn:hover {
+  background-color: rgba(28, 28, 26, 0.07);
+  border-color: var(--border-subtle);
+}
+
+.carousel-btn:active {
+  background-color: rgba(28, 28, 26, 0.13);
+}
+
+.carousel-btn:focus-visible {
+  outline: 2px solid var(--text-main);
+  outline-offset: 2px;
+}
+
+.carousel-counter {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  min-width: 40px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+}
+
+/* ==========================================================================
+   Expandable Artist Statement ("read more" / "read less")
+   ========================================================================== */
+
+.readmore-body {
+  position: relative;
+  max-height: 24rem;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+}
+
+.readmore-body.is-expanded {
+  max-height: 140rem;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.readmore-btn {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: none;
+  padding: 8px 0;
+  margin-top: 2px;
+  font-family: inherit;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.readmore-btn:hover {
+  color: var(--text-main);
+}
+
+/* ==========================================================================
+   About, Contact & CV Pages
+   ========================================================================== */
+
+.text-column {
+  max-width: 62ch;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.text-column p {
+  margin: 0 0 1.2em;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) minmax(0, 380px);
+  gap: 32px;
+  align-items: start;
+}
+
+.contact-email {
+  font-size: 1.08rem;
+  letter-spacing: 0.01em;
+  word-break: break-word;
+}
+
+.contact-photo {
+  width: 100%;
+  max-width: 380px;
+}
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(240px, 340px);
+  gap: 40px;
+  align-items: start;
+}
+
+.cv-content {
+  max-width: 66ch;
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+.cv-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 1.6em 0 0.5em;
+}
+
+.cv-heading:first-child {
+  margin-top: 0;
+}
+
+.cv-year {
+  font-weight: 400;
+  margin: 0.7em 0 0.2em;
+  color: var(--text-muted);
+}
+
+.cv-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cv-list li {
+  overflow-wrap: anywhere;
+}
+
+.cv-list a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-subtle);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.cv-video-wrap {
+  position: sticky;
+  top: 28px;
+}
+
+.cv-video-wrap video {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  background: #111;
+}
+
+/* ==========================================================================
+   Lightbox Modal
+   ========================================================================== */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(18, 18, 17, 0.94);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 20px 68px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  appearance: none;
+  background: transparent;
+  border: none;
+  color: #f3f2ee;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 2rem;
+  line-height: 1;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+
+.lightbox-stage {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.lightbox-bar {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #f3f2ee;
+}
+
+.lightbox-btn {
+  appearance: none;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 3px;
+  color: #f3f2ee;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  min-width: 44px;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.lightbox-counter {
+  font-size: 0.92rem;
+  min-width: 46px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Responsive Mobile & Tablet (< 900px)
+   ========================================================================== */
+
+@media (max-width: 899px) {
+  .site-shell {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .mobile-header {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface-translucent);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .mobile-header-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: var(--header-height);
+    padding: 8px 16px;
+  }
+
+  .mobile-brand {
+    font-size: 1.25rem;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+
+  .mobile-menu-btn {
+    appearance: none;
+    -webkit-appearance: none;
+    background: transparent;
+    border: 1px solid var(--border-subtle);
+    border-radius: 3px;
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 0.95rem;
+    min-height: 40px;
+    min-width: 44px;
+    padding: 6px 12px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .mobile-menu-icon {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    width: 16px;
+    height: 14px;
+  }
+
+  .mobile-menu-icon span {
+    display: block;
+    width: 100%;
+    height: 1.5px;
+    background: currentColor;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  .mobile-menu-btn[aria-expanded="true"] .mobile-menu-icon span:first-child {
+    transform: translateY(2.75px) rotate(45deg);
+  }
+
+  .mobile-menu-btn[aria-expanded="true"] .mobile-menu-icon span:last-child {
+    transform: translateY(-2.75px) rotate(-45deg);
+  }
+
+  .mobile-drawer {
+    display: none;
+    padding: 6px 16px 18px;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .mobile-drawer.is-open {
+    display: block;
+  }
+
+  .mobile-drawer .nav-list {
+    gap: 0;
+  }
+
+  .mobile-drawer .nav-list > li > a {
+    display: block;
+    padding: 11px 4px;
+    font-size: 1.08rem;
+    border-bottom: 1px solid rgba(28, 28, 26, 0.07);
+  }
+
+  .mobile-drawer .nav-list > li:last-child > a {
+    border-bottom: none;
+  }
+
+  .mobile-drawer .nav-sublist {
+    margin: 0 0 6px 18px;
+    gap: 0;
+  }
+
+  .mobile-drawer .nav-sublist a {
+    display: block;
+    padding: 9px 4px;
+    font-size: 0.98rem;
+  }
+
+  /* Quick section jump bar on mobile (Immigration Forms) */
+  .mobile-section-bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 16px;
+    border-top: 1px solid rgba(28, 28, 26, 0.07);
+    font-size: 0.92rem;
+    overflow-x: auto;
+  }
+
+  .mobile-section-bar a {
+    text-decoration: none;
+    padding: 4px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+    color: var(--text-muted);
+  }
+
+  .mobile-section-bar a.is-active {
+    color: var(--text-main);
+    text-decoration: line-through;
+    background: rgba(28, 28, 26, 0.06);
+  }
+
+  .gallery-section-anchor {
+    scroll-margin-top: 112px;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: 20px 16px 56px;
+    max-width: 100%;
+  }
+
+  .artwork-list {
+    gap: 48px;
+  }
+
+  .artwork-row,
+  .artwork-row--narrow,
+  .artwork-row--stacked {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    max-width: 100%;
+  }
+
+  .carousel-viewport {
+    aspect-ratio: 4 / 3;
+    max-height: 62vh;
+  }
+
+  .artwork-carousel--wide .carousel-viewport {
+    aspect-ratio: 3 / 2;
+    max-height: 62vh;
+  }
+
+  .artwork-carousel--portrait .carousel-viewport {
+    aspect-ratio: 4 / 5;
+    max-height: 68vh;
+  }
+
+  .carousel-slide {
+    justify-content: center;
+  }
+
+  .carousel-slide img {
+    object-position: center;
+  }
+
+  .artwork-single .artwork-img {
+    max-height: 68vh;
+    object-position: center;
+    margin: 0 auto;
+  }
+
+  /* Generous thumb-friendly bottom arrows on mobile */
+  .carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 10px;
+    padding: 2px 0;
+    border-top: 1px solid rgba(28, 28, 26, 0.08);
+    border-bottom: 1px solid rgba(28, 28, 26, 0.08);
+  }
+
+  .carousel-btn {
+    min-width: 56px;
+    min-height: 44px;
+    font-size: 1.25rem;
+    padding: 8px 16px;
+  }
+
+  .carousel-counter {
+    font-size: 0.9rem;
+  }
+
+  .artwork-caption {
+    font-size: 0.98rem;
+    line-height: 1.58;
+  }
+
+  .artwork-thanks {
+    text-align: left;
+    margin-top: 8px;
+  }
+
+  .readmore-body {
+    max-height: 18rem;
+  }
+
+  .contact-grid,
+  .cv-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .cv-video-wrap {
+    position: static;
+  }
+
+  .cv-video-wrap video {
+    max-width: 100%;
+  }
+}
