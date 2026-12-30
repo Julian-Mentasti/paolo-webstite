@@ -7,78 +7,37 @@
     <link rel="icon" type="image/png" href="resources/amphora.png">
     <link rel="stylesheet" href="style.css">
   </head>
-  <body>
+  <body data-cms-app>
     <header class="mobile-header">
       <div class="mobile-header-bar">
-        <a class="mobile-brand" href="index.html"><s>Paolo Mentasti</s></a>
+        <a class="mobile-brand" data-mobile-brand href="#home">Paolo Mentasti</a>
         <button type="button" class="mobile-menu-btn" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation">
           <span>Menu</span>
           <span class="mobile-menu-icon" aria-hidden="true"><span></span><span></span></span>
         </button>
       </div>
       <nav id="mobile-nav" class="mobile-drawer" data-nav-drawer aria-label="Main navigation">
-        <ul class="nav-list">
-          <li><a href="immigration.html">Immigration Forms</a></li>
-          <li><a href="heaven.html">Heaven is under our feet as well as over our heads</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="cv.html">cv</a></li>
-        </ul>
+        <ul class="nav-list" data-mobile-nav></ul>
       </nav>
+      <nav class="mobile-section-bar" data-mobile-section-bar aria-label="Exhibition sections" hidden></nav>
     </header>
 
     <div class="site-shell">
       <aside class="sidebar">
         <nav aria-label="Main navigation">
-          <a class="site-title" href="index.html"><s>Paolo Mentasti</s></a>
-          <ul class="nav-list">
-            <li><a href="immigration.html">Immigration Forms</a></li>
-            <li><a href="heaven.html">Heaven is under our feet as well as over our heads</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="cv.html">cv</a></li>
-          </ul>
+          <a class="site-title" data-desktop-brand href="#home">Paolo Mentasti</a>
+          <ul class="nav-list" data-desktop-nav></ul>
         </nav>
       </aside>
 
-      <main class="main-content">
-        <div class="home-hero">
-          <img id="hero-image" class="artwork-img" alt="Paolo Mentasti artwork" decoding="async">
-          <noscript>
-            <img class="artwork-img" src="random/heaven-vases.jpg" alt="Heaven is under our feet as well as over our heads">
-          </noscript>
-          <script src="random/images.js"></script>
-          <script>
-            (function () {
-              var list = window.RANDOM_HERO_IMAGES;
-              var img = document.getElementById('hero-image');
-              if (!img || !Array.isArray(list) || list.length === 0) return;
-
-              var lastSrc = '';
-              try {
-                lastSrc = sessionStorage.getItem('paolo_last_hero') || '';
-              } catch (e) {}
-
-              var pool = list.length > 1
-                ? list.filter(function (item) { return item.src !== lastSrc; })
-                : list;
-              var choice = pool[Math.floor(Math.random() * pool.length)];
-
-              img.src = choice.src;
-              img.alt = choice.alt || 'Paolo Mentasti artwork';
-              try {
-                sessionStorage.setItem('paolo_last_hero', choice.src);
-              } catch (e) {}
-            })();
-          </script>
-          <p class="site-credit">
-            Website by <a href="https://www.mentasti.net" target="_blank" rel="noopener">Julian Mentasti Meza</a>
-          </p>
-        </div>
+      <main class="main-content" data-cms-main>
+        <div class="cms-loading" aria-live="polite">Loading&hellip;</div>
       </main>
     </div>
 
     <script src="popcorn.js"></script>
+    <script src="config.js"></script>
     <script src="site.js"></script>
+    <script src="cms.js"></script>
   </body>
 </html>

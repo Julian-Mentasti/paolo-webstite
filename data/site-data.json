@@ -1,0 +1,675 @@
+{
+    "spreadsheetId":  "18mxcIScAbgnPS9f8qNUgf-GWGcBgmnMfETlUSTmNaKE",
+    "tabs":  {
+                 "Pages":  [
+                               {
+                                   "slug":  "home",
+                                   "title":  "Paolo Mentasti",
+                                   "type":  "home",
+                                   "tab":  "Home",
+                                   "visible":  "yes",
+                                   "favicon":  "resources/amphora.png"
+                               },
+                               {
+                                   "slug":  "immigration",
+                                   "title":  "Immigration Forms",
+                                   "type":  "gallery",
+                                   "tab":  "Immigration Forms",
+                                   "visible":  "yes",
+                                   "favicon":  "resources/amphora.png"
+                               },
+                               {
+                                   "slug":  "heaven",
+                                   "title":  "Heaven is under our feet as well as over our heads",
+                                   "type":  "gallery",
+                                   "tab":  "Heaven",
+                                   "visible":  "yes",
+                                   "favicon":  "resources/amphora.png"
+                               },
+                               {
+                                   "slug":  "about",
+                                   "title":  "About",
+                                   "type":  "about",
+                                   "tab":  "About",
+                                   "visible":  "yes",
+                                   "favicon":  "resources/amphora.png"
+                               },
+                               {
+                                   "slug":  "contact",
+                                   "title":  "Contact",
+                                   "type":  "contact",
+                                   "tab":  "Contact",
+                                   "visible":  "yes",
+                                   "favicon":  "resources/email_symbol.png"
+                               },
+                               {
+                                   "slug":  "cv",
+                                   "title":  "cv",
+                                   "type":  "cv",
+                                   "tab":  "CV",
+                                   "visible":  "yes",
+                                   "favicon":  "resources/document-with-picture.png"
+                               }
+                           ],
+                 "Home":  [
+                              {
+                                  "image":  "random/snakewire.jpg",
+                                  "alt":  "Snake~wire, Terracotta Guard of The Land of Open Graves",
+                                  "credit_text":  "Julian Mentasti Meza",
+                                  "credit_url":  "https://www.mentasti.net"
+                              },
+                              {
+                                  "image":  "random/sundial.jpg",
+                                  "alt":  "Horizontal Sundial For the Arizona-Sonora Desert (Proposal)",
+                                  "credit_text":  "",
+                                  "credit_url":  ""
+                              },
+                              {
+                                  "image":  "random/heaven-vases.jpg",
+                                  "alt":  "Heaven is under our feet as well as over our heads",
+                                  "credit_text":  "",
+                                  "credit_url":  ""
+                              },
+                              {
+                                  "image":  "random/pussywillow.jpg",
+                                  "alt":  "Fossilized pussy willow in full bud plucked at Swan Island, Maine on Jan 31, 1906",
+                                  "credit_text":  "",
+                                  "credit_url":  ""
+                              }
+                          ],
+                 "Immigration Forms":  [
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "To Bear on Both Sides (Barbed Amphora)",
+                                               "medium":  "Earthenware and Glaze on a structolite, plywood bisected obelisk",
+                                               "description":  "A vessel can hold content inside its walls, such as water, and traces of history and culture on its surface. Looking at ancient vessels in museum vitrines, it strikes me how those pots will never hold water again. The potential of their surfaces to act as vessels for history has curtailed their intrinsic function. I began to think of their painted surfaces as signs of their lost ability to hold water.\n\nThe etymology of the word \"amphora\" is roughly \"to bear on both sides,\" referring to the characteristic handles on either side of the ceramic vase. Amphorae were the first mass-produced containers—powerful tools to bring in goods from distant corners of empires. Walls, fences, and barbed wire are also psychically and physically borne on both sides.\n\nBarbed wire was invented in the nineteenth century so settlers of the American west could quickly demarcate property. The barbed wire fences, baring its sharp barbs on either side, kept cattle in and Native Americans out. Barbed wire—or the devil\u0027s rope, as Native Americans called it—was sent to the U.S.-Mexico border as surplus from the trench warfare of WWI.\n\nAfter the Mexican-American War, when the U.S. took more than half of Mexico\u0027s territory, the U.S. erected 276 obelisk monuments alongside the new border to mark the newly conquered land. This was a time when the young U.S. appealed to ancient architectural forms to visually project and justify its power. Nowadays, the old monuments are wedged between walls, barbed wire and high-tech surveillance equipment, their symbolic power undercut by the newer, more violent physical enforcers.\n\nThe barbed wire amphorae are made by coiling earthenware into the traditional shape and displaying them on bisected obelisks. The barbed wire—while maintaining its violent appearance—is now fragile and delicate, vulnerable to the touch. Akin to those vessels at the Met that can no longer hold water, these surfaces hold symbolic reminders of the pain and violence executed at the territorial margins. The characteristic amphora handles are there but cannot be held—viewers bear the form with their eyes and the reality of the border with their conscience.",
+                                               "images":  "media/2a. To bear on both sides (barbed amphora).jpg\nmedia/2c. installobelisks _amphoras.jpg\nmedia/2b. To bear on both sides (barbed-wire amphora side).jpg",
+                                               "layout":  "narrow",
+                                               "aspect":  "portrait",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "yes"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "To Bear on Both Sides (Rust Barbed Amphora)",
+                                               "medium":  "Earthenware and washes on structolite, plywood bisected obelisk",
+                                               "description":  "",
+                                               "images":  "media/3a. To bear on both sides (rust barbed-wire amphora).jpg\nmedia/3b. To bear on both sides (rust barbed-wire amphora)2.jpg\nmedia/3c. To bear on both sides (rust barbed-wire amphora)3.jpg",
+                                               "layout":  "narrow",
+                                               "aspect":  "portrait",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "To Bear on Both Sides (used vase)",
+                                               "medium":  "Earthenware and washes on structolite, plywood bisected obelisk",
+                                               "description":  "",
+                                               "images":  "media/4a. usedvase.jpg\nmedia/4b. usedvase2.jpg",
+                                               "layout":  "narrow",
+                                               "aspect":  "portrait",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "Snake~wire, Terracotta Guard of The Land of Open Graves",
+                                               "medium":  "Earthenware, grog, steel, hardware, plywood",
+                                               "description":  "",
+                                               "images":  "media/5a. snakewire.jpg\nmedia/5b. snakewireangle.jpg\nmedia/5c. snakewireabove.jpg\nmedia/5d. snakewireback.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "Backyard Assembly",
+                                               "medium":  "Stoneware and Glaze",
+                                               "description":  "",
+                                               "images":  "media/6a. Backyard assembly.jpg\nmedia/6b. Backyard assembly.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "video",
+                                               "link_url":  "https://www.youtube.com/watch?v=7WWh7yTrcpo\u0026feature=youtu.be",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "Backyard Assembly Tile Drawing",
+                                               "medium":  "Stoneware and Glaze",
+                                               "description":  "",
+                                               "images":  "media/7a backyard assembly tile drawing.jpg\nmedia/7b. crt dvd posts.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "video",
+                                               "link_url":  "https://www.youtube.com/watch?v=7WWh7yTrcpo\u0026feature=youtu.be",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "Horizontal Sundial For the Arizona-Sonora Desert (Proposal)",
+                                               "medium":  "Earthenware, nylon stockings, metal wire, sun",
+                                               "description":  "",
+                                               "images":  "media/8a. horizontalsundialforthedesert.jpg\nmedia/8b. horizontalsundialfromabove.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "pdf of handout essay",
+                                               "link_url":  "pdfs/Sundials for the US-Mexico border.pdf",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "Polar Sundial for the Border Wall",
+                                               "medium":  "Earthenware, Steel, Bass wood, sun",
+                                               "description":  "",
+                                               "images":  "media/9a. polarsundialforthewall.jpg\nmedia/9b. polarsundialinstall.jpg\nmedia/9c. sundials install.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "pdf of handout essay",
+                                               "link_url":  "pdfs/Sundials for the US-Mexico border.pdf",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "Broken Amphora Tile",
+                                               "medium":  "Stoneware, underglaze, superglue",
+                                               "description":  "",
+                                               "images":  "media/10. broken amphora tile.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "Pua",
+                                               "medium":  "Earthenware, glaze",
+                                               "description":  "",
+                                               "images":  "media/11a. pua.jpg\nmedia/11b. puawithinstall.jpg\nmedia/11c. puaoutside.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "wide",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "PM",
+                                               "medium":  "Stoneware, washes",
+                                               "description":  "",
+                                               "images":  "media/12a. pm.jpg\nmedia/12b. pm side.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "wide",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "Parasite",
+                                               "medium":  "Bronze, water, developing tray",
+                                               "description":  "",
+                                               "images":  "media/13a. parasite.jpg\nmedia/13b. parasitecloseup.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "wide",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Sculpture",
+                                               "title":  "Clock",
+                                               "medium":  "Stoneware, glaze, washes",
+                                               "description":  "",
+                                               "images":  "media/14. clock.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Drawing",
+                                               "title":  "Of Fences 1",
+                                               "medium":  "Pen on handmade paper",
+                                               "description":  "",
+                                               "images":  "media/15a. of fences 1.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Drawing",
+                                               "title":  "Of Fences 2",
+                                               "medium":  "Pencil on handmade paper",
+                                               "description":  "",
+                                               "images":  "media/16a. of fences 2.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Drawing",
+                                               "title":  "Of fences 3",
+                                               "medium":  "Pen on handmade paper",
+                                               "description":  "",
+                                               "images":  "media/17a. of fences 3.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Drawing",
+                                               "title":  "Of Fences 4",
+                                               "medium":  "Pen on handmade paper",
+                                               "description":  "",
+                                               "images":  "media/18a. 1of fences 4.jpg\nmedia/18b. drawingsinstall.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Drawing",
+                                               "title":  "Of fences (watermark)",
+                                               "medium":  "Pencil on handmade paper with watermark",
+                                               "description":  "",
+                                               "images":  "media/19a. of fences watermark.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Drawing",
+                                               "title":  "Of fences (watermark) 2",
+                                               "medium":  "Pencil on handmade paper with watermark",
+                                               "description":  "",
+                                               "images":  "media/20a. of fences watermark2.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Photo",
+                                               "title":  "\"we have one enemy and that is ice\"",
+                                               "medium":  "",
+                                               "description":  "",
+                                               "images":  "ice/we have one enemy and that is ice 02.jpg\nice/we have one enemy and that is ice 01.jpg\nmedia/21a. we have one enemy install from outside.jpg\nice/ice sitting.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "wide",
+                                               "link_label":  "pdf of handout",
+                                               "link_url":  "pdfs/we have one enemy.pdf",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Photo",
+                                               "title":  "remesas (remittances)",
+                                               "medium":  "Two transparent digital prints attached to opposite sides of a window",
+                                               "description":  "",
+                                               "images":  "media/22a. remesas.jpg\nmedia/22b. remesasinstall.jpg\nmedia/22c. remesasside.jpg",
+                                               "layout":  "side",
+                                               "aspect":  "standard",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Photo",
+                                               "title":  "Wall reservoir",
+                                               "medium":  "Digital Print",
+                                               "description":  "",
+                                               "images":  "media/23a. vase wall.jpg\nmedia/23c. vase wall photo install.jpg",
+                                               "layout":  "narrow",
+                                               "aspect":  "portrait",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           },
+                                           {
+                                               "section":  "Photo",
+                                               "title":  "",
+                                               "medium":  "",
+                                               "description":  "Thank you, to everyone who helped me put this show together",
+                                               "images":  "media/24. thank you flower vase.jpg",
+                                               "layout":  "thanks",
+                                               "aspect":  "portrait",
+                                               "link_label":  "",
+                                               "link_url":  "",
+                                               "collapsible":  "no"
+                                           }
+                                       ],
+                 "Heaven":  [
+                                {
+                                    "section":  "",
+                                    "title":  "Heaven is under our feet as well as over our heads",
+                                    "medium":  "",
+                                    "description":  "Installation photographs of exhibition at Temple Contemporary",
+                                    "images":  "media2/install/install1.jpg\nmedia2/install/install2.jpg\nmedia2/install/install3.jpg\nmedia2/install/install4.jpg\nmedia2/install/install5.jpg\nmedia2/install/install6.jpg\nmedia2/install/install7.jpg",
+                                    "layout":  "stacked",
+                                    "aspect":  "wide",
+                                    "link_label":  "",
+                                    "link_url":  "",
+                                    "collapsible":  "no"
+                                },
+                                {
+                                    "section":  "",
+                                    "title":  "Sacred Porcelainized Offerings",
+                                    "medium":  "Earthenware, steel, acrylic paint, aluminum, float glass, porcelain, fabric, wood, mason stain",
+                                    "description":  "The angle of the sundial\u0027s gnomon (the shadow-casting triangle) corresponds to the co-latitude of the site in which the sacred offering in the glass casket was excavated. The single etched line on the dial plate records the time of the excavated. The sundial mark set this sacred offering apart from similar and identical sacred offerings unburied in other places and times.",
+                                    "images":  "media2/pole/PorcelainizedSacredOfferings1.jpg\nmedia2/pole/PorcelainizedSacredOfferings2.jpg\nmedia2/pole/PorcelainizedSacredOfferings3.jpg\nmedia2/pole/PorcelainizedSacredOfferings4.jpg",
+                                    "layout":  "narrow",
+                                    "aspect":  "portrait",
+                                    "link_label":  "",
+                                    "link_url":  "",
+                                    "collapsible":  "no"
+                                },
+                                {
+                                    "section":  "",
+                                    "title":  "Fossilized pussy willow in full bud plucked at Swan Island, Maine on Jan 31, 1906",
+                                    "medium":  "Stoneware, pitch, glass, porcelain, fabric, wood, steel",
+                                    "description":  "Delicately fragile, this is the crystalized fossil of the pussy willow twig that was framed by the officers of the American Ice Company as a reminder of the conditions the ice business confronted that year, as recorded in the New York Times on February 6, 1906. The pussy willow was excavated from the site on which the American Ice Company once stood after its location was revealed in a vision. While the card the officers attached to the pussy willow was also found porcelainized, it is not known what frame for the pussy willow the officers decided to buy.\n\nThe pussy willow is in a reliquary made entirely of pitch, a viscoelastic polymer fluid with a viscosity 230 billion times that of water, to discourage it from melting away.",
+                                    "images":  "media2/pussywillow/Fossilizedpussywillow1.jpg\nmedia2/pussywillow/Fossilizedpussywillow2.jpg\nmedia2/pussywillow/Fossilizedpussywillow3.jpg\nmedia2/pussywillow/Fossilizedpussywillow4.jpg\nmedia2/pussywillow/Fossilizedpussywillow5.jpg\nmedia2/pussywillow/Fossilizedpussywillow6.jpg",
+                                    "layout":  "stacked",
+                                    "aspect":  "wide",
+                                    "link_label":  "",
+                                    "link_url":  "",
+                                    "collapsible":  "no"
+                                },
+                                {
+                                    "section":  "",
+                                    "title":  "Miraculous Deluge",
+                                    "medium":  "Ceramic, oxide washes, underglaze, mason stains",
+                                    "description":  "The following clay tablets depict a deluge in which not a drop was spilled.",
+                                    "images":  "media2/deluge drawings/deluge1.jpg\nmedia2/deluge drawings/deluge2.jpg\nmedia2/deluge drawings/deluge3.jpg\nmedia2/deluge drawings/deluge4.jpg\nmedia2/deluge drawings/deluge5.jpg\nmedia2/deluge drawings/deluge6.jpg\nmedia2/deluge drawings/deluge7.jpg\nmedia2/deluge drawings/deluge8.jpg\nmedia2/deluge drawings/deluge9.jpg",
+                                    "layout":  "stacked",
+                                    "aspect":  "standard",
+                                    "link_label":  "",
+                                    "link_url":  "",
+                                    "collapsible":  "no"
+                                },
+                                {
+                                    "section":  "",
+                                    "title":  "For the future to be open, space has to be open too (ongoing)",
+                                    "medium":  "Stoneware, wood, stain, wax, felt, brass",
+                                    "description":  "From larger and more profane to smaller and more sacred, the plaque marking the property line on the sidewalk outside of The Wharton School of the University of Pennsylvania is devotedly copied in clay, shrinking with every iteration to make the line disappear from the earthly realm and into heaven.",
+                                    "images":  "media2/space plaque 2/1.jpg\nmedia2/space plaque 2/2.jpg\nmedia2/space plaque 2/3.jpg\nmedia2/space plaque 2/4.jpg\nmedia2/space plaque 2/5.jpg\nmedia2/space plaque 2/6.jpg\nmedia2/space plaque 2/7.jpg\nmedia2/space plaque 2/8.jpg\nmedia2/space plaque 2/9.jpg\nmedia2/space plaque 2/10.jpg\nmedia2/space plaque 2/11.jpg\nmedia2/space plaque 2/12.jpg",
+                                    "layout":  "stacked",
+                                    "aspect":  "wide",
+                                    "link_label":  "",
+                                    "link_url":  "",
+                                    "collapsible":  "no"
+                                },
+                                {
+                                    "section":  "",
+                                    "title":  "Heaven is under our feet as well as over our heads",
+                                    "medium":  "Porcelain, cobalt oxide",
+                                    "description":  "These vases depict the frozen water cycle through its many stages. In the early nineteenth century, Frederick Tudor, a Boston merchant, began to ship ice harvested out of frozen New England lakes to tropical parts of the world. Using saws, frozen water would be carved, put on a train to Boston harbor where it would be loaded onto a brig and shipped to be sold in the south, the West Indies, Cuba, and as far away as India. In 2019 I was awarded a fellowship to travel to Chennai, India to investigate one of the last remaining ice houses built by Tudor. When I arrived the city had run out of water. A rapid population boom had depleted its aquifer. The urban sprawl cemented and sealed acres of land, preventing rainwater from quenching the aquifers below. To remedy the situation tanker trucks full of water were brought in from other parts of the country. As I saw people filling up their colorful plastic water jugs from the trucks, I noted water leaking out of the vessels and onto the hard ground below.\n\nI used the plastic water jug from Chennai as the form in which I would present my research on the frozen water cycle to the fellowship committee. The bottoms of the jugs are cut open to mirror the leakage I witnessed in Chennai. It wasn\u0027t until after I made the ceramic jugs that I found out about the 4th-century BC grave goods discovered in southern Italy: vessels with open bottoms, rendering them useless for the living. Historians infer that libations for the dead were poured through the open vases into the ground containing the human remains.\n\n–\n\nAs requested by Temple Contemporary a plastic tarp has been placed underneath the piece to protect the gallery floor from the leaking jugs.",
+                                    "images":  "media2/vases/heaven1.jpg\nmedia2/vases/heaven2.jpg\nmedia2/vases/heaven3.jpg\nmedia2/vases/heaven4.jpg\nmedia2/vases/heaven5.jpg\nmedia2/vases/heaven6.jpg\nmedia2/vases/heaven7.jpg",
+                                    "layout":  "stacked",
+                                    "aspect":  "wide",
+                                    "link_label":  "",
+                                    "link_url":  "",
+                                    "collapsible":  "no"
+                                },
+                                {
+                                    "section":  "",
+                                    "title":  "Ice",
+                                    "medium":  "Ice",
+                                    "description":  "Originally weighing close to a ton, this frozen water cube was found in the deep sea wreckage of the Tuscany, a wayward brigantine ship that sank in Antarctic waters. The frozen water cube is displayed inside a bubble to conserve it.",
+                                    "images":  "media2/ice/ice1.jpg\nmedia2/ice/ice2.jpg\nmedia2/ice/ice3.jpg\nmedia2/ice/ice4.jpg",
+                                    "layout":  "stacked",
+                                    "aspect":  "standard",
+                                    "link_label":  "",
+                                    "link_url":  "",
+                                    "collapsible":  "no"
+                                }
+                            ],
+                 "About":  [
+                               {
+                                   "paragraph":  "Paolo Mentasti was born and raised on a plane flying between Sao Paulo, Bogota and Mexico City. He received his BFA from The Cooper Union in 2020 and his MFA in Sculpture from Tyler School of Art and Architecture at Temple University in 2023. He is currently the Technical Assistant in Sculpture at Tyler School of Art and Architecture.",
+                                   "shape":  "amphora"
+                               },
+                               {
+                                   "paragraph":  "Mentasti\u0027s artwork sets out to examine the untimeliness of contemporary life, borrowing archaeology as a method to enter the present and the future by forging a proleptic archaeological record composed of artifacts, traces, and tools produced for interpretation. Using ceramics, the past and present is cited, the future is invoked, and fictions are dressed in the cloak of history. This forged record is an attempt to perceive the temporal ambiguity of the present by materializing the future examination of the contemporary: archaic vessels that will have contained the pigmentary remains of a current invasive species; archaeological measuring sticks forgotten at various sites that will have been interpreted as sacrificial offerings; casts of plastic water jugs used to gather trucked-in water in drought, seen as grave goods for their cut-out bottoms. These art objects mix references from different cultures, times, and locations, in conversation with the blurring of distinctions between the sacred and the profane achieved by standard museum displays. The ceramic pieces are artifacts-to-be whose interpretation one can only fail to imagine. Instead of attempting to settle the out-of-place and the out-of-time, this project extends them, offering the future to itself.",
+                                   "shape":  ""
+                               }
+                           ],
+                 "Contact":  [
+                                 {
+                                     "email_display":  "mentasti(DOT)p(AT)gmail(DOT)com",
+                                     "note":  "",
+                                     "image":  "resources/handdog.jpg",
+                                     "image_alt":  "Hand petting a sleeping dog through a wooden fence"
+                                 }
+                             ],
+                 "CV":  [
+                            {
+                                "category":  "Education",
+                                "year":  "2023",
+                                "entry":  "MFA in Sculpture, Tyler School of Art and Architecture, Temple University, Philadelphia",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Education",
+                                "year":  "2020",
+                                "entry":  "BFA, The Cooper Union for the Advancement of Science and Art, New York, NY",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Solo Exhibition",
+                                "year":  "2023",
+                                "entry":  "*Heaven is under our feet as well as over our heads,* Temple Contemporary, 2001 N 13th St, Philadelphia, PA",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Solo Exhibition",
+                                "year":  "2021",
+                                "entry":  "*_E____,* The Holland Project, 140 Vesta Street, Reno, NV",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Solo Exhibition",
+                                "year":  "2019",
+                                "entry":  "*Immigration Forms,* Cooper Union Colonnade, 7 East 7th Street, New York, NY",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2023",
+                                "entry":  "April 29th to May 21st, *What a Time to Be Alive,* Atelier Art Gallery, 1301 N 31st St. Suite 2, Philadelphia, PA",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2023",
+                                "entry":  "February 18th to February 22nd, *Partage,* Atelier Art Gallery, 1301 N 31st St. Suite 2, Philadelphia, PA",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2022",
+                                "entry":  "January 17th to March 15th, *Baitball #2,* Palazzo San Giuseppe in Polignano a Mare, Italy",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2022",
+                                "entry":  "March 12th to May 8th, *No End in Sight,* Verge Center for the Arts (NCECA), 625 S St, Sacramento, CA",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2022",
+                                "entry":  "May 7th to June 4th, *I\u0027ll Take Care of You,* Pilot+Projects, 1719 N 5th St, Philadelphia, PA",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2021",
+                                "entry":  "March 4th to April 2nd, *Sobre/mesa,* The Clemente, 107 Suffolk St, New York, NY",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2019",
+                                "entry":  "April 12th to May 3rd, *Greenwich House Pottery Student Exhibition,* Jane Hartsook Gallery, 16 Jones Street, New York, NY",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2018",
+                                "entry":  "July 19th to July 22nd, *Patchwork,* group show, 555 West 25th Street, New York, NY",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2017",
+                                "entry":  "May 21st to June 9th, *Cooper Union End of Year Show,* 41 Cooper Square Gallery \u0026 7 East 7th Street, New York, NY",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2017",
+                                "entry":  "October 17th to 21st, *Early Show,* curated by Megan Lee and Jacob Jackmauh, 41 Cooper Square Gallery, New York, NY",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2017",
+                                "entry":  "November 28th to December 2nd, *Experimental Printmaking Show,* 7 East 7th Street, New York, NY",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2016",
+                                "entry":  "May 24th to June 12th, *Cooper Union End of Year Show Foundation Year,* 7 East 7th Street, New York, NY",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Selected Group Exhibitions",
+                                "year":  "2016",
+                                "entry":  "December 6th to 10th, *Student Papermaking Exhibition,* 7 East 7th Street, New York, NY",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Awards and Fellowships",
+                                "year":  "2023",
+                                "entry":  "Dean\u0027s Support for Student Research Award, Temple University",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Awards and Fellowships",
+                                "year":  "2022",
+                                "entry":  "Dean\u0027s Support for Student Research Award, Temple University",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Awards and Fellowships",
+                                "year":  "2021",
+                                "entry":  "University Fellowship, Temple University",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Awards and Fellowships",
+                                "year":  "2020",
+                                "entry":  "Elliot Lash Memorial Prize for excellence in sculpture",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Awards and Fellowships",
+                                "year":  "2020",
+                                "entry":  "Creative Time Emerging Artist Open Call — shortlisted",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Awards and Fellowships",
+                                "year":  "2019",
+                                "entry":  "Martin Rothenberg Travel Fellowship — Chennai, India",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Awards and Fellowships",
+                                "year":  "2016",
+                                "entry":  "SOMA+CU Summer Residency Program, Mexico City, Mexico, July",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Awards and Fellowships",
+                                "year":  "2016",
+                                "entry":  "First Year Art History Prize for an outstanding first-year essay from The Cooper Union Faculty of Humanities and Social Sciences",
+                                "link_label":  "",
+                                "link_url":  ""
+                            },
+                            {
+                                "category":  "Press",
+                                "year":  "2022",
+                                "entry":  "Review: No End in Sight. Erin Kaczkowski and Tom Betthauser. Appears in the December 2022 issue of Ceramics Monthly.",
+                                "link_label":  "ceramicartsnetwork.org",
+                                "link_url":  "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/review-no-end-in-sight#"
+                            },
+                            {
+                                "category":  "Press",
+                                "year":  "2021",
+                                "entry":  "Paolo Mentasti\u0027s post-human world: part \u0027Little Shop of Horrors,\u0027 part frontier steampunk.",
+                                "link_label":  "doublescoop.art",
+                                "link_url":  "https://www.doublescoop.art/paolo-mentastis-post-human-world-is-part-little-shop-of-horrors-part-frontier-steampunk/"
+                            },
+                            {
+                                "category":  "Press",
+                                "year":  "2020",
+                                "entry":  "Cooper Union Senior Snapshots: Art 2020.",
+                                "link_label":  "cooper.edu",
+                                "link_url":  "https://cooper.edu/art/news/senior-snapshots-art-2020"
+                            },
+                            {
+                                "category":  "Media",
+                                "year":  "",
+                                "entry":  "resources/dogcv.mp4",
+                                "link_label":  "",
+                                "link_url":  ""
+                            }
+                        ]
+             }
+}

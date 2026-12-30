@@ -73,6 +73,22 @@ ul {
   padding: 0;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+.cms-loading {
+  color: var(--text-muted);
+  font-style: italic;
+  padding: 12px 0;
+}
+
+.contact-note {
+  margin-top: 12px;
+  font-size: 0.96rem;
+  color: var(--text-muted);
+}
+
 /* ==========================================================================
    Site Shell & Navigation
    ========================================================================== */

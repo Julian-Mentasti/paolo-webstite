@@ -1,20 +1,29 @@
 /**
- * Site interactions:
- * 1. Mobile navigation drawer & scroll-spy for exhibition subsections
- * 2. Static, arrow-driven artwork carousels (never auto-advances; touch swipe + keyboard)
- * 3. Expandable artist text ("read more" / "read less")
- * 4. Minimalist click-to-enlarge lightbox for artwork inspection
+ * Reusable UI interactions (works for both static pages and dynamic CMS renders):
+ * 1. Mobile navigation drawer
+ * 2. Subsection scroll-spy (supports dynamic page routes like #immigration/drawing)
+ * 3. Static, arrow-driven artwork carousels (never auto-advances; touch swipe + keyboard)
+ * 4. Expandable artist text ("read more" / "read less")
+ * 5. Minimalist click-to-enlarge lightbox
+ * 6. Amphora concrete-text height fitter (About page)
  */
 (function () {
   'use strict';
+
+  var scrollSpyCleanup = null;
+  var amphoraCleanup = null;
+  var lightboxApi = null;
+  var mobileNavInitialized = false;
 
   /* ------------------------------------------------------------------------
    * 1. Mobile Navigation Drawer
    * --------------------------------------------------------------------- */
   function initMobileNav() {
+    if (mobileNavInitialized) return;
     var toggle = document.querySelector('[data-nav-toggle]');
     var drawer = document.querySelector('[data-nav-drawer]');
     if (!toggle || !drawer) return;
+    mobileNavInitialized = true;
 
     function setOpen(open) {
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
@@ -27,14 +36,12 @@
       setOpen(!isOpen);
     });
 
-    // Close drawer when any link inside is tapped (especially in-page anchors)
     drawer.addEventListener('click', function (e) {
       if (e.target.closest('a')) {
         setOpen(false);
       }
     });
 
-    // Close on Escape
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
         setOpen(false);
@@ -42,7 +49,6 @@
       }
     });
 
-    // Close if resized to desktop
     window.addEventListener('resize', function () {
       if (window.innerWidth >= 900 && toggle.getAttribute('aria-expanded') === 'true') {
         setOpen(false);
@@ -51,23 +57,25 @@
   }
 
   /* ------------------------------------------------------------------------
-   * 2. Subsection Scroll-Spy (Immigration Forms: Sculpture / Drawing / Photo)
+   * 2. Subsection Scroll-Spy
    * --------------------------------------------------------------------- */
-  function initScrollSpy() {
-    var sectionIds = ['sculpture', 'drawing', 'photo'];
-    var sections = sectionIds
-      .map(function (id) { return document.getElementById(id); })
-      .filter(Boolean);
-    if (!sections.length) return;
+  function initScrollSpy(pageSlug) {
+    if (scrollSpyCleanup) {
+      scrollSpyCleanup();
+      scrollSpyCleanup = null;
+    }
 
+    var anchors = Array.prototype.slice.call(
+      document.querySelectorAll('[data-section-anchor]')
+    );
     var links = Array.prototype.slice.call(
       document.querySelectorAll('[data-section-link]')
     );
-    if (!links.length) return;
+    if (!anchors.length || !links.length) return;
 
-    function setActive(id) {
+    function setActive(sectionSlug) {
       links.forEach(function (link) {
-        var active = link.getAttribute('data-section-link') === id;
+        var active = link.getAttribute('data-section-link') === sectionSlug;
         link.classList.toggle('is-active', active);
         if (active) {
           link.setAttribute('aria-current', 'location');
@@ -79,57 +87,68 @@
 
     function updateFromScroll() {
       var offset = window.innerWidth < 900 ? 150 : 120;
-      var current = sections[0].id;
-      for (var i = 0; i < sections.length; i++) {
-        var rect = sections[i].getBoundingClientRect();
+      var current = anchors[0].getAttribute('data-section-anchor');
+      for (var i = 0; i < anchors.length; i++) {
+        var rect = anchors[i].getBoundingClientRect();
         if (rect.top <= offset) {
-          current = sections[i].id;
+          current = anchors[i].getAttribute('data-section-anchor');
         }
       }
       setActive(current);
     }
 
-    // Intercept section link clicks so repeated clicks and mobile drawer collapses
-    // always land accurately on the target section.
+    var clickHandlers = [];
     links.forEach(function (link) {
-      link.addEventListener('click', function (e) {
-        var id = link.getAttribute('data-section-link');
-        var target = id ? document.getElementById(id) : null;
+      var onClick = function (e) {
+        var secSlug = link.getAttribute('data-section-link');
+        var target = document.querySelector('[data-section-anchor="' + secSlug + '"]');
         if (!target) return;
         e.preventDefault();
         window.requestAnimationFrame(function () {
           target.scrollIntoView({ behavior: 'smooth', block: 'start' });
           if (window.history && window.history.replaceState) {
-            window.history.replaceState(null, '', '#' + id);
+            var hash = pageSlug ? '#' + pageSlug + '/' + secSlug : '#' + secSlug;
+            window.history.replaceState(null, '', hash);
           }
-          setActive(id);
+          setActive(secSlug);
         });
-      });
+      };
+      link.addEventListener('click', onClick);
+      clickHandlers.push({ el: link, fn: onClick });
     });
 
     var ticking = false;
-    window.addEventListener(
-      'scroll',
-      function () {
-        if (!ticking) {
-          ticking = true;
-          window.requestAnimationFrame(function () {
-            updateFromScroll();
-            ticking = false;
-          });
-        }
-      },
-      { passive: true }
-    );
+    var onScroll = function () {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(function () {
+          updateFromScroll();
+          ticking = false;
+        });
+      }
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
     updateFromScroll();
+
+    scrollSpyCleanup = function () {
+      window.removeEventListener('scroll', onScroll);
+      clickHandlers.forEach(function (item) {
+        item.el.removeEventListener('click', item.fn);
+      });
+    };
   }
 
   /* ------------------------------------------------------------------------
    * 3. Static, Arrow-Driven Artwork Carousels (Zero Auto-Play)
    * --------------------------------------------------------------------- */
-  function initCarousels() {
-    var carousels = document.querySelectorAll('[data-carousel]');
+  function initCarousels(root) {
+    var scope = root || document;
+    var carousels = scope.querySelectorAll('[data-carousel]');
     carousels.forEach(function (carousel) {
+      if (carousel._carouselReady) return;
+      carousel._carouselReady = true;
+
       var track = carousel.querySelector('.carousel-track');
       var slides = carousel.querySelectorAll('.carousel-slide');
       var prevBtn = carousel.querySelector('[data-prev]');
@@ -158,17 +177,12 @@
       }
 
       if (prevBtn) {
-        prevBtn.addEventListener('click', function () {
-          goTo(index - 1);
-        });
+        prevBtn.addEventListener('click', function () { goTo(index - 1); });
       }
       if (nextBtn) {
-        nextBtn.addEventListener('click', function () {
-          goTo(index + 1);
-        });
+        nextBtn.addEventListener('click', function () { goTo(index + 1); });
       }
 
-      // Keyboard navigation when carousel has focus
       carousel.addEventListener('keydown', function (e) {
         if (e.key === 'ArrowLeft') {
           e.preventDefault();
@@ -179,7 +193,6 @@
         }
       });
 
-      // Touch swipe support on mobile (horizontal swipes only; vertical scroll stays smooth)
       if (viewport && total > 1) {
         var startX = 0;
         var startY = 0;
@@ -204,21 +217,15 @@
             var dx = e.changedTouches[0].clientX - startX;
             var dy = e.changedTouches[0].clientY - startY;
             if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.3) {
-              if (dx < 0) {
-                goTo(index + 1);
-              } else {
-                goTo(index - 1);
-              }
+              goTo(dx < 0 ? index + 1 : index - 1);
             }
           },
           { passive: true }
         );
       }
 
-      // Expose current index for lightbox sync
       carousel._getIndex = function () { return index; };
       carousel._goTo = goTo;
-
       update();
     });
   }
@@ -226,9 +233,12 @@
   /* ------------------------------------------------------------------------
    * 4. Expandable Artist Statement ("read more" / "read less")
    * --------------------------------------------------------------------- */
-  function initReadMore() {
-    var toggles = document.querySelectorAll('[data-readmore-toggle]');
+  function initReadMore(root) {
+    var scope = root || document;
+    var toggles = scope.querySelectorAll('[data-readmore-toggle]');
     toggles.forEach(function (btn) {
+      if (btn._readmoreReady) return;
+      btn._readmoreReady = true;
       var targetId = btn.getAttribute('aria-controls');
       var body = targetId ? document.getElementById(targetId) : null;
       if (!body) return;
@@ -244,11 +254,10 @@
   }
 
   /* ------------------------------------------------------------------------
-   * 5. Minimalist Lightbox (Click any artwork image to view full-screen)
+   * 5. Minimalist Lightbox (Singleton overlay, re-binds new images cleanly)
    * --------------------------------------------------------------------- */
-  function initLightbox() {
-    var galleryImgs = document.querySelectorAll('.artwork-img');
-    if (!galleryImgs.length) return;
+  function ensureLightbox() {
+    if (lightboxApi) return lightboxApi;
 
     var overlay = document.createElement('div');
     overlay.className = 'lightbox';
@@ -295,7 +304,7 @@
       }
     }
 
-    function openLightbox(group, idx, carousel, trigger) {
+    function open(group, idx, carousel, trigger) {
       activeGroup = group;
       activeIndex = idx;
       activeCarousel = carousel || null;
@@ -306,7 +315,7 @@
       lbClose.focus();
     }
 
-    function closeLightbox() {
+    function close() {
       overlay.classList.remove('is-open');
       document.body.classList.remove('lightbox-open');
       if (triggerEl && typeof triggerEl.focus === 'function') {
@@ -320,28 +329,23 @@
       renderLightbox();
     }
 
-    lbClose.addEventListener('click', closeLightbox);
+    lbClose.addEventListener('click', close);
     lbPrev.addEventListener('click', function () { step(-1); });
     lbNext.addEventListener('click', function () { step(1); });
 
     overlay.addEventListener('click', function (e) {
       if (e.target === overlay || e.target.classList.contains('lightbox-stage')) {
-        closeLightbox();
+        close();
       }
     });
 
     document.addEventListener('keydown', function (e) {
       if (!overlay.classList.contains('is-open')) return;
-      if (e.key === 'Escape') {
-        closeLightbox();
-      } else if (e.key === 'ArrowLeft') {
-        step(-1);
-      } else if (e.key === 'ArrowRight') {
-        step(1);
-      }
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') step(-1);
+      else if (e.key === 'ArrowRight') step(1);
     });
 
-    // Touch swipe in lightbox
     var lbStartX = 0;
     var lbStartY = 0;
     overlay.addEventListener(
@@ -366,7 +370,19 @@
       { passive: true }
     );
 
+    lightboxApi = { open: open, close: close };
+    return lightboxApi;
+  }
+
+  function initLightbox(root) {
+    var scope = root || document;
+    var galleryImgs = scope.querySelectorAll('.artwork-img');
+    if (!galleryImgs.length) return;
+    var lb = ensureLightbox();
+
     galleryImgs.forEach(function (img) {
+      if (img._lightboxReady) return;
+      img._lightboxReady = true;
       img.addEventListener('click', function () {
         var carousel = img.closest('[data-carousel]');
         if (carousel) {
@@ -374,9 +390,9 @@
             carousel.querySelectorAll('.artwork-img')
           );
           var idx = imgs.indexOf(img);
-          openLightbox(imgs, idx >= 0 ? idx : 0, carousel, img);
+          lb.open(imgs, idx >= 0 ? idx : 0, carousel, img);
         } else {
-          openLightbox([img], 0, null, img);
+          lb.open([img], 0, null, img);
         }
       });
     });
@@ -385,8 +401,14 @@
   /* ------------------------------------------------------------------------
    * 6. Amphora Text Fitter (About page — keeps text filling from rim to foot)
    * --------------------------------------------------------------------- */
-  function initAmphoraFit() {
-    var vessel = document.querySelector('[data-amphora]');
+  function initAmphoraFit(root) {
+    if (amphoraCleanup) {
+      amphoraCleanup();
+      amphoraCleanup = null;
+    }
+
+    var scope = root || document;
+    var vessel = scope.querySelector('[data-amphora]');
     if (!vessel) return;
 
     function lastParagraphBottom() {
@@ -398,8 +420,7 @@
 
     function fit() {
       var low = 420;
-      var high = 1400;
-      // Binary search for the smallest height where the final paragraph ends inside the foot
+      var high = 1600;
       for (var i = 0; i < 12; i++) {
         var mid = Math.round((low + high) * 0.5);
         vessel.style.height = mid + 'px';
@@ -418,19 +439,37 @@
       document.fonts.ready.then(fit);
     }
     var resizeTimer = null;
-    window.addEventListener('resize', function () {
+    var onResize = function () {
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(fit, 80);
-    });
+    };
+    window.addEventListener('resize', onResize);
+
+    amphoraCleanup = function () {
+      window.removeEventListener('resize', onResize);
+      clearTimeout(resizeTimer);
+    };
   }
+
+  window.SiteUI = {
+    initMobileNav: initMobileNav,
+    initScrollSpy: initScrollSpy,
+    initCarousels: initCarousels,
+    initReadMore: initReadMore,
+    initLightbox: initLightbox,
+    initAmphoraFit: initAmphoraFit
+  };
 
   function init() {
     initMobileNav();
-    initScrollSpy();
-    initCarousels();
-    initReadMore();
-    initLightbox();
-    initAmphoraFit();
+    // Auto-init if static page content is already in the DOM
+    if (!document.querySelector('[data-cms-app]')) {
+      initScrollSpy();
+      initCarousels();
+      initReadMore();
+      initLightbox();
+      initAmphoraFit();
+    }
   }
 
   if (document.readyState === 'loading') {
