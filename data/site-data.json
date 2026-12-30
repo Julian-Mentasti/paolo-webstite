@@ -6,83 +6,88 @@
                                    "page name":  "Paolo Mentasti",
                                    "page type":  "Home",
                                    "spreadsheet tab":  "Home",
-                                   "show on site?":  "Yes",
+                                   "show on site?":  "TRUE",
                                    "url slug":  "home",
-                                   "icon link":  "resources/amphora.png"
+                                   "icon link":  "https://mentasti.art/resources/amphora.png"
                                },
                                {
                                    "page name":  "Immigration Forms",
                                    "page type":  "Exhibition Gallery",
                                    "spreadsheet tab":  "Immigration Forms",
-                                   "show on site?":  "Yes",
+                                   "show on site?":  "TRUE",
                                    "url slug":  "immigration",
-                                   "icon link":  "resources/amphora.png"
+                                   "icon link":  "https://mentasti.art/resources/amphora.png"
                                },
                                {
                                    "page name":  "Heaven is under our feet as well as over our heads",
                                    "page type":  "Exhibition Gallery",
                                    "spreadsheet tab":  "Heaven",
-                                   "show on site?":  "Yes",
+                                   "show on site?":  "TRUE",
                                    "url slug":  "heaven",
-                                   "icon link":  "resources/amphora.png"
+                                   "icon link":  "https://mentasti.art/resources/amphora.png"
                                },
                                {
                                    "page name":  "About",
                                    "page type":  "About",
                                    "spreadsheet tab":  "About",
-                                   "show on site?":  "Yes",
+                                   "show on site?":  "TRUE",
                                    "url slug":  "about",
-                                   "icon link":  "resources/amphora.png"
+                                   "icon link":  "https://mentasti.art/resources/amphora.png"
                                },
                                {
                                    "page name":  "Contact",
                                    "page type":  "Contact",
                                    "spreadsheet tab":  "Contact",
-                                   "show on site?":  "Yes",
+                                   "show on site?":  "TRUE",
                                    "url slug":  "contact",
-                                   "icon link":  "resources/email_symbol.png"
+                                   "icon link":  "https://mentasti.art/resources/email_symbol.png"
                                },
                                {
                                    "page name":  "cv",
                                    "page type":  "CV",
                                    "spreadsheet tab":  "CV",
-                                   "show on site?":  "Yes",
+                                   "show on site?":  "TRUE",
                                    "url slug":  "cv",
-                                   "icon link":  "resources/document-with-picture.png"
+                                   "icon link":  "https://mentasti.art/resources/document-with-picture.png"
                                }
                            ],
                  "Home":  [
                               {
+                                  "show?":  "TRUE",
                                   "caption / alt text":  "Snake~wire, Terracotta Guard of The Land of Open Graves",
-                                  "photo link (or drive url)":  "random/snakewire.jpg",
+                                  "photo link (or drive url)":  "https://mentasti.art/random/snakewire.jpg",
                                   "website credit name":  "Julian Mentasti Meza",
                                   "website credit url":  "https://www.mentasti.net"
                               },
                               {
+                                  "show?":  "TRUE",
                                   "caption / alt text":  "Horizontal Sundial For the Arizona-Sonora Desert (Proposal)",
-                                  "photo link (or drive url)":  "random/sundial.jpg",
+                                  "photo link (or drive url)":  "https://mentasti.art/random/sundial.jpg",
                                   "website credit name":  "",
                                   "website credit url":  ""
                               },
                               {
+                                  "show?":  "TRUE",
                                   "caption / alt text":  "Heaven is under our feet as well as over our heads",
-                                  "photo link (or drive url)":  "random/heaven-vases.jpg",
+                                  "photo link (or drive url)":  "https://mentasti.art/random/heaven-vases.jpg",
                                   "website credit name":  "",
                                   "website credit url":  ""
                               },
                               {
+                                  "show?":  "TRUE",
                                   "caption / alt text":  "Fossilized pussy willow in full bud plucked at Swan Island, Maine on Jan 31, 1906",
-                                  "photo link (or drive url)":  "random/pussywillow.jpg",
+                                  "photo link (or drive url)":  "https://mentasti.art/random/pussywillow.jpg",
                                   "website credit name":  "",
                                   "website credit url":  ""
                               }
                           ],
                  "Immigration Forms":  [
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "To Bear on Both Sides (Barbed Amphora)",
                                                "medium":  "Earthenware and Glaze on a structolite, plywood bisected obelisk",
                                                "description":  "A vessel can hold content inside its walls, such as water, and traces of history and culture on its surface. Looking at ancient vessels in museum vitrines, it strikes me how those pots will never hold water again. The potential of their surfaces to act as vessels for history has curtailed their intrinsic function. I began to think of their painted surfaces as signs of their lost ability to hold water.\n\nThe etymology of the word \"amphora\" is roughly \"to bear on both sides,\" referring to the characteristic handles on either side of the ceramic vase. Amphorae were the first mass-produced containers—powerful tools to bring in goods from distant corners of empires. Walls, fences, and barbed wire are also psychically and physically borne on both sides.\n\nBarbed wire was invented in the nineteenth century so settlers of the American west could quickly demarcate property. The barbed wire fences, baring its sharp barbs on either side, kept cattle in and Native Americans out. Barbed wire—or the devil\u0027s rope, as Native Americans called it—was sent to the U.S.-Mexico border as surplus from the trench warfare of WWI.\n\nAfter the Mexican-American War, when the U.S. took more than half of Mexico\u0027s territory, the U.S. erected 276 obelisk monuments alongside the new border to mark the newly conquered land. This was a time when the young U.S. appealed to ancient architectural forms to visually project and justify its power. Nowadays, the old monuments are wedged between walls, barbed wire and high-tech surveillance equipment, their symbolic power undercut by the newer, more violent physical enforcers.\n\nThe barbed wire amphorae are made by coiling earthenware into the traditional shape and displaying them on bisected obelisks. The barbed wire—while maintaining its violent appearance—is now fragile and delicate, vulnerable to the touch. Akin to those vessels at the Met that can no longer hold water, these surfaces hold symbolic reminders of the pain and violence executed at the territorial margins. The characteristic amphora handles are there but cannot be held—viewers bear the form with their eyes and the reality of the border with their conscience.",
-                                               "photo link (or drive url)":  "media/2a. To bear on both sides (barbed amphora).jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/2a.%20To%20bear%20on%20both%20sides%20(barbed%20amphora).jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Tall Portrait",
                                                "frame shape":  "Tall (3:4)",
@@ -91,10 +96,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/2c. installobelisks _amphoras.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/2c.%20installobelisks%20_amphoras.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -103,10 +109,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/2b. To bear on both sides (barbed-wire amphora side).jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/2b.%20To%20bear%20on%20both%20sides%20(barbed-wire%20amphora%20side).jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -115,10 +122,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "To Bear on Both Sides (Rust Barbed Amphora)",
                                                "medium":  "Earthenware and washes on structolite, plywood bisected obelisk",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/3a. To bear on both sides (rust barbed-wire amphora).jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/3a.%20To%20bear%20on%20both%20sides%20(rust%20barbed-wire%20amphora).jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Tall Portrait",
                                                "frame shape":  "Tall (3:4)",
@@ -127,10 +135,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/3b. To bear on both sides (rust barbed-wire amphora)2.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/3b.%20To%20bear%20on%20both%20sides%20(rust%20barbed-wire%20amphora)2.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -139,10 +148,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/3c. To bear on both sides (rust barbed-wire amphora)3.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/3c.%20To%20bear%20on%20both%20sides%20(rust%20barbed-wire%20amphora)3.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -151,10 +161,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "To Bear on Both Sides (used vase)",
                                                "medium":  "Earthenware and washes on structolite, plywood bisected obelisk",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/4a. usedvase.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/4a.%20usedvase.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Tall Portrait",
                                                "frame shape":  "Tall (3:4)",
@@ -163,10 +174,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/4b. usedvase2.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/4b.%20usedvase2.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -175,10 +187,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Snake~wire, Terracotta Guard of The Land of Open Graves",
                                                "medium":  "Earthenware, grog, steel, hardware, plywood",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/5a. snakewire.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/5a.%20snakewire.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -187,10 +200,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/5b. snakewireangle.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/5b.%20snakewireangle.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -199,10 +213,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/5c. snakewireabove.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/5c.%20snakewireabove.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -211,10 +226,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/5d. snakewireback.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/5d.%20snakewireback.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -223,10 +239,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Backyard Assembly",
                                                "medium":  "Stoneware and Glaze",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/6a. Backyard assembly.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/6a.%20Backyard%20assembly.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -235,10 +252,11 @@
                                                "extra link url":  "https://www.youtube.com/watch?v=7WWh7yTrcpo\u0026feature=youtu.be"
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/6b. Backyard assembly.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/6b.%20Backyard%20assembly.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -247,10 +265,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Backyard Assembly Tile Drawing",
                                                "medium":  "Stoneware and Glaze",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/7a backyard assembly tile drawing.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/7a%20backyard%20assembly%20tile%20drawing.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -259,10 +278,11 @@
                                                "extra link url":  "https://www.youtube.com/watch?v=7WWh7yTrcpo\u0026feature=youtu.be"
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/7b. crt dvd posts.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/7b.%20crt%20dvd%20posts.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -271,22 +291,24 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Horizontal Sundial For the Arizona-Sonora Desert (Proposal)",
                                                "medium":  "Earthenware, nylon stockings, metal wire, sun",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/8a. horizontalsundialforthedesert.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/8a.%20horizontalsundialforthedesert.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
                                                "read more?":  "No",
                                                "extra link label":  "pdf of handout essay",
-                                               "extra link url":  "pdfs/Sundials for the US-Mexico border.pdf"
+                                               "extra link url":  "https://mentasti.art/pdfs/Sundials%20for%20the%20US-Mexico%20border.pdf"
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/8b. horizontalsundialfromabove.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/8b.%20horizontalsundialfromabove.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -295,22 +317,24 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Polar Sundial for the Border Wall",
                                                "medium":  "Earthenware, Steel, Bass wood, sun",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/9a. polarsundialforthewall.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/9a.%20polarsundialforthewall.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
                                                "read more?":  "No",
                                                "extra link label":  "pdf of handout essay",
-                                               "extra link url":  "pdfs/Sundials for the US-Mexico border.pdf"
+                                               "extra link url":  "https://mentasti.art/pdfs/Sundials%20for%20the%20US-Mexico%20border.pdf"
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/9b. polarsundialinstall.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/9b.%20polarsundialinstall.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -319,10 +343,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/9c. sundials install.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/9c.%20sundials%20install.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -331,10 +356,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Broken Amphora Tile",
                                                "medium":  "Stoneware, underglaze, superglue",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/10. broken amphora tile.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/10.%20broken%20amphora%20tile.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -343,10 +369,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Pua",
                                                "medium":  "Earthenware, glaze",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/11a. pua.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/11a.%20pua.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Wide (3:2)",
@@ -355,10 +382,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/11b. puawithinstall.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/11b.%20puawithinstall.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -367,10 +395,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/11c. puaoutside.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/11c.%20puaoutside.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -379,10 +408,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "PM",
                                                "medium":  "Stoneware, washes",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/12a. pm.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/12a.%20pm.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Wide (3:2)",
@@ -391,10 +421,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/12b. pm side.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/12b.%20pm%20side.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -403,10 +434,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Parasite",
                                                "medium":  "Bronze, water, developing tray",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/13a. parasite.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/13a.%20parasite.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Wide (3:2)",
@@ -415,10 +447,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/13b. parasitecloseup.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/13b.%20parasitecloseup.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -427,10 +460,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Clock",
                                                "medium":  "Stoneware, glaze, washes",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/14. clock.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/14.%20clock.jpg",
                                                "section":  "Sculpture",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -439,10 +473,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Of Fences 1",
                                                "medium":  "Pen on handmade paper",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/15a. of fences 1.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/15a.%20of%20fences%201.jpg",
                                                "section":  "Drawing",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -451,10 +486,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Of Fences 2",
                                                "medium":  "Pencil on handmade paper",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/16a. of fences 2.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/16a.%20of%20fences%202.jpg",
                                                "section":  "Drawing",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -463,10 +499,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Of fences 3",
                                                "medium":  "Pen on handmade paper",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/17a. of fences 3.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/17a.%20of%20fences%203.jpg",
                                                "section":  "Drawing",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -475,10 +512,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Of Fences 4",
                                                "medium":  "Pen on handmade paper",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/18a. 1of fences 4.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/18a.%201of%20fences%204.jpg",
                                                "section":  "Drawing",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -487,10 +525,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/18b. drawingsinstall.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/18b.%20drawingsinstall.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -499,10 +538,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Of fences (watermark)",
                                                "medium":  "Pencil on handmade paper with watermark",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/19a. of fences watermark.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/19a.%20of%20fences%20watermark.jpg",
                                                "section":  "Drawing",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -511,10 +551,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Of fences (watermark) 2",
                                                "medium":  "Pencil on handmade paper with watermark",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/20a. of fences watermark2.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/20a.%20of%20fences%20watermark2.jpg",
                                                "section":  "Drawing",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -523,22 +564,24 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "\"we have one enemy and that is ice\"",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "ice/we have one enemy and that is ice 02.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/ice/we%20have%20one%20enemy%20and%20that%20is%20ice%2002.jpg",
                                                "section":  "Photo",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Wide (3:2)",
                                                "read more?":  "No",
                                                "extra link label":  "pdf of handout",
-                                               "extra link url":  "pdfs/we have one enemy.pdf"
+                                               "extra link url":  "https://mentasti.art/pdfs/we%20have%20one%20enemy.pdf"
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "ice/we have one enemy and that is ice 01.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/ice/we%20have%20one%20enemy%20and%20that%20is%20ice%2001.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -547,10 +590,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/21a. we have one enemy install from outside.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/21a.%20we%20have%20one%20enemy%20install%20from%20outside.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -559,10 +603,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "ice/ice sitting.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/ice/ice%20sitting.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -571,10 +616,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "remesas (remittances)",
                                                "medium":  "Two transparent digital prints attached to opposite sides of a window",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/22a. remesas.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/22a.%20remesas.jpg",
                                                "section":  "Photo",
                                                "layout":  "Side by Side",
                                                "frame shape":  "Standard (4:3)",
@@ -583,10 +629,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/22b. remesasinstall.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/22b.%20remesasinstall.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -595,10 +642,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/22c. remesasside.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/22c.%20remesasside.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -607,10 +655,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Wall reservoir",
                                                "medium":  "Digital Print",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/23a. vase wall.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/23a.%20vase%20wall.jpg",
                                                "section":  "Photo",
                                                "layout":  "Tall Portrait",
                                                "frame shape":  "Tall (3:4)",
@@ -619,10 +668,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "",
                                                "medium":  "",
                                                "description":  "",
-                                               "photo link (or drive url)":  "media/23c. vase wall photo install.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/23c.%20vase%20wall%20photo%20install.jpg",
                                                "section":  "",
                                                "layout":  "",
                                                "frame shape":  "",
@@ -631,10 +681,11 @@
                                                "extra link url":  ""
                                            },
                                            {
+                                               "show?":  "TRUE",
                                                "artwork title":  "Thank you",
                                                "medium":  "",
                                                "description":  "Thank you, to everyone who helped me put this show together",
-                                               "photo link (or drive url)":  "media/24. thank you flower vase.jpg",
+                                               "photo link (or drive url)":  "https://mentasti.art/media/24.%20thank%20you%20flower%20vase.jpg",
                                                "section":  "Photo",
                                                "layout":  "Closing Note",
                                                "frame shape":  "Tall (3:4)",
@@ -645,10 +696,11 @@
                                        ],
                  "Heaven":  [
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "Heaven is under our feet as well as over our heads",
                                     "medium":  "",
                                     "description":  "Installation photographs of exhibition at Temple Contemporary",
-                                    "photo link (or drive url)":  "media2/install/install1.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/install/install1.jpg",
                                     "section":  "",
                                     "layout":  "Full Width",
                                     "frame shape":  "Wide (3:2)",
@@ -657,10 +709,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/install/install2.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/install/install2.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -669,10 +722,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/install/install3.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/install/install3.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -681,10 +735,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/install/install4.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/install/install4.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -693,10 +748,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/install/install5.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/install/install5.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -705,10 +761,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/install/install6.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/install/install6.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -717,10 +774,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/install/install7.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/install/install7.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -729,10 +787,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "Sacred Porcelainized Offerings",
                                     "medium":  "Earthenware, steel, acrylic paint, aluminum, float glass, porcelain, fabric, wood, mason stain",
                                     "description":  "The angle of the sundial\u0027s gnomon (the shadow-casting triangle) corresponds to the co-latitude of the site in which the sacred offering in the glass casket was excavated. The single etched line on the dial plate records the time of the excavated. The sundial mark set this sacred offering apart from similar and identical sacred offerings unburied in other places and times.",
-                                    "photo link (or drive url)":  "media2/pole/PorcelainizedSacredOfferings1.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/pole/PorcelainizedSacredOfferings1.jpg",
                                     "section":  "",
                                     "layout":  "Tall Portrait",
                                     "frame shape":  "Tall (3:4)",
@@ -741,10 +800,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/pole/PorcelainizedSacredOfferings2.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/pole/PorcelainizedSacredOfferings2.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -753,10 +813,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/pole/PorcelainizedSacredOfferings3.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/pole/PorcelainizedSacredOfferings3.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -765,10 +826,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/pole/PorcelainizedSacredOfferings4.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/pole/PorcelainizedSacredOfferings4.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -777,10 +839,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "Fossilized pussy willow in full bud plucked at Swan Island, Maine on Jan 31, 1906",
                                     "medium":  "Stoneware, pitch, glass, porcelain, fabric, wood, steel",
                                     "description":  "Delicately fragile, this is the crystalized fossil of the pussy willow twig that was framed by the officers of the American Ice Company as a reminder of the conditions the ice business confronted that year, as recorded in the New York Times on February 6, 1906. The pussy willow was excavated from the site on which the American Ice Company once stood after its location was revealed in a vision. While the card the officers attached to the pussy willow was also found porcelainized, it is not known what frame for the pussy willow the officers decided to buy.\n\nThe pussy willow is in a reliquary made entirely of pitch, a viscoelastic polymer fluid with a viscosity 230 billion times that of water, to discourage it from melting away.",
-                                    "photo link (or drive url)":  "media2/pussywillow/Fossilizedpussywillow1.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/pussywillow/Fossilizedpussywillow1.jpg",
                                     "section":  "",
                                     "layout":  "Full Width",
                                     "frame shape":  "Wide (3:2)",
@@ -789,10 +852,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/pussywillow/Fossilizedpussywillow2.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/pussywillow/Fossilizedpussywillow2.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -801,10 +865,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/pussywillow/Fossilizedpussywillow3.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/pussywillow/Fossilizedpussywillow3.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -813,10 +878,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/pussywillow/Fossilizedpussywillow4.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/pussywillow/Fossilizedpussywillow4.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -825,10 +891,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/pussywillow/Fossilizedpussywillow5.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/pussywillow/Fossilizedpussywillow5.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -837,10 +904,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/pussywillow/Fossilizedpussywillow6.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/pussywillow/Fossilizedpussywillow6.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -849,10 +917,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "Miraculous Deluge",
                                     "medium":  "Ceramic, oxide washes, underglaze, mason stains",
                                     "description":  "The following clay tablets depict a deluge in which not a drop was spilled.",
-                                    "photo link (or drive url)":  "media2/deluge drawings/deluge1.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/deluge%20drawings/deluge1.jpg",
                                     "section":  "",
                                     "layout":  "Full Width",
                                     "frame shape":  "Standard (4:3)",
@@ -861,10 +930,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/deluge drawings/deluge2.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/deluge%20drawings/deluge2.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -873,10 +943,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/deluge drawings/deluge3.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/deluge%20drawings/deluge3.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -885,10 +956,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/deluge drawings/deluge4.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/deluge%20drawings/deluge4.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -897,10 +969,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/deluge drawings/deluge5.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/deluge%20drawings/deluge5.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -909,10 +982,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/deluge drawings/deluge6.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/deluge%20drawings/deluge6.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -921,10 +995,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/deluge drawings/deluge7.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/deluge%20drawings/deluge7.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -933,10 +1008,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/deluge drawings/deluge8.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/deluge%20drawings/deluge8.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -945,10 +1021,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/deluge drawings/deluge9.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/deluge%20drawings/deluge9.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -957,10 +1034,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "For the future to be open, space has to be open too (ongoing)",
                                     "medium":  "Stoneware, wood, stain, wax, felt, brass",
                                     "description":  "From larger and more profane to smaller and more sacred, the plaque marking the property line on the sidewalk outside of The Wharton School of the University of Pennsylvania is devotedly copied in clay, shrinking with every iteration to make the line disappear from the earthly realm and into heaven.",
-                                    "photo link (or drive url)":  "media2/space plaque 2/1.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/1.jpg",
                                     "section":  "",
                                     "layout":  "Full Width",
                                     "frame shape":  "Wide (3:2)",
@@ -969,10 +1047,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/2.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/2.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -981,10 +1060,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/3.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/3.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -993,10 +1073,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/4.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/4.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1005,10 +1086,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/5.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/5.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1017,10 +1099,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/6.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/6.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1029,10 +1112,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/7.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/7.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1041,10 +1125,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/8.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/8.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1053,10 +1138,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/9.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/9.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1065,10 +1151,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/10.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/10.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1077,10 +1164,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/11.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/11.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1089,10 +1177,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/space plaque 2/12.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/space%20plaque%202/12.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1101,10 +1190,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "Heaven is under our feet as well as over our heads",
                                     "medium":  "Porcelain, cobalt oxide",
                                     "description":  "These vases depict the frozen water cycle through its many stages. In the early nineteenth century, Frederick Tudor, a Boston merchant, began to ship ice harvested out of frozen New England lakes to tropical parts of the world. Using saws, frozen water would be carved, put on a train to Boston harbor where it would be loaded onto a brig and shipped to be sold in the south, the West Indies, Cuba, and as far away as India. In 2019 I was awarded a fellowship to travel to Chennai, India to investigate one of the last remaining ice houses built by Tudor. When I arrived the city had run out of water. A rapid population boom had depleted its aquifer. The urban sprawl cemented and sealed acres of land, preventing rainwater from quenching the aquifers below. To remedy the situation tanker trucks full of water were brought in from other parts of the country. As I saw people filling up their colorful plastic water jugs from the trucks, I noted water leaking out of the vessels and onto the hard ground below.\n\nI used the plastic water jug from Chennai as the form in which I would present my research on the frozen water cycle to the fellowship committee. The bottoms of the jugs are cut open to mirror the leakage I witnessed in Chennai. It wasn\u0027t until after I made the ceramic jugs that I found out about the 4th-century BC grave goods discovered in southern Italy: vessels with open bottoms, rendering them useless for the living. Historians infer that libations for the dead were poured through the open vases into the ground containing the human remains.\n\n–\n\nAs requested by Temple Contemporary a plastic tarp has been placed underneath the piece to protect the gallery floor from the leaking jugs.",
-                                    "photo link (or drive url)":  "media2/vases/heaven1.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/vases/heaven1.jpg",
                                     "section":  "",
                                     "layout":  "Full Width",
                                     "frame shape":  "Wide (3:2)",
@@ -1113,10 +1203,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/vases/heaven2.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/vases/heaven2.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1125,10 +1216,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/vases/heaven3.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/vases/heaven3.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1137,10 +1229,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/vases/heaven4.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/vases/heaven4.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1149,10 +1242,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/vases/heaven5.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/vases/heaven5.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1161,10 +1255,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/vases/heaven6.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/vases/heaven6.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1173,10 +1268,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/vases/heaven7.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/vases/heaven7.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1185,10 +1281,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "Ice",
                                     "medium":  "Ice",
                                     "description":  "Originally weighing close to a ton, this frozen water cube was found in the deep sea wreckage of the Tuscany, a wayward brigantine ship that sank in Antarctic waters. The frozen water cube is displayed inside a bubble to conserve it.",
-                                    "photo link (or drive url)":  "media2/ice/ice1.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/ice/ice1.jpg",
                                     "section":  "",
                                     "layout":  "Full Width",
                                     "frame shape":  "Standard (4:3)",
@@ -1197,10 +1294,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/ice/ice2.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/ice/ice2.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1209,10 +1307,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/ice/ice3.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/ice/ice3.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1221,10 +1320,11 @@
                                     "extra link url":  ""
                                 },
                                 {
+                                    "show?":  "TRUE",
                                     "artwork title":  "",
                                     "medium":  "",
                                     "description":  "",
-                                    "photo link (or drive url)":  "media2/ice/ice4.jpg",
+                                    "photo link (or drive url)":  "https://mentasti.art/media2/ice/ice4.jpg",
                                     "section":  "",
                                     "layout":  "",
                                     "frame shape":  "",
@@ -1235,24 +1335,28 @@
                             ],
                  "About":  [
                                {
+                                   "show?":  "TRUE",
                                    "paragraph":  "Paolo Mentasti was born and raised on a plane flying between Sao Paulo, Bogota and Mexico City. He received his BFA from The Cooper Union in 2020 and his MFA in Sculpture from Tyler School of Art and Architecture at Temple University in 2023. He is currently the Technical Assistant in Sculpture at Tyler School of Art and Architecture.",
                                    "bio style":  "Amphora Vase"
                                },
                                {
+                                   "show?":  "TRUE",
                                    "paragraph":  "Mentasti\u0027s artwork sets out to examine the untimeliness of contemporary life, borrowing archaeology as a method to enter the present and the future by forging a proleptic archaeological record composed of artifacts, traces, and tools produced for interpretation. Using ceramics, the past and present is cited, the future is invoked, and fictions are dressed in the cloak of history. This forged record is an attempt to perceive the temporal ambiguity of the present by materializing the future examination of the contemporary: archaic vessels that will have contained the pigmentary remains of a current invasive species; archaeological measuring sticks forgotten at various sites that will have been interpreted as sacrificial offerings; casts of plastic water jugs used to gather trucked-in water in drought, seen as grave goods for their cut-out bottoms. These art objects mix references from different cultures, times, and locations, in conversation with the blurring of distinctions between the sacred and the profane achieved by standard museum displays. The ceramic pieces are artifacts-to-be whose interpretation one can only fail to imagine. Instead of attempting to settle the out-of-place and the out-of-time, this project extends them, offering the future to itself.",
                                    "bio style":  ""
                                }
                            ],
                  "Contact":  [
                                  {
+                                     "show photo?":  "TRUE",
                                      "email display":  "mentasti(DOT)p(AT)gmail(DOT)com",
                                      "optional note":  "",
-                                     "photo link (or drive url)":  "resources/handdog.jpg",
+                                     "photo link (or drive url)":  "https://mentasti.art/resources/handdog.jpg",
                                      "photo alt text":  "Hand petting a sleeping dog through a wooden fence"
                                  }
                              ],
                  "CV":  [
                             {
+                                "show?":  "TRUE",
                                 "category":  "Education",
                                 "year":  "2023",
                                 "entry (wrap *italics* in asterisks)":  "MFA in Sculpture, Tyler School of Art and Architecture, Temple University, Philadelphia",
@@ -1260,6 +1364,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Education",
                                 "year":  "2020",
                                 "entry (wrap *italics* in asterisks)":  "BFA, The Cooper Union for the Advancement of Science and Art, New York, NY",
@@ -1267,6 +1372,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Solo Exhibition",
                                 "year":  "2023",
                                 "entry (wrap *italics* in asterisks)":  "*Heaven is under our feet as well as over our heads,* Temple Contemporary, 2001 N 13th St, Philadelphia, PA",
@@ -1274,6 +1380,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Solo Exhibition",
                                 "year":  "2021",
                                 "entry (wrap *italics* in asterisks)":  "*_E____,* The Holland Project, 140 Vesta Street, Reno, NV",
@@ -1281,6 +1388,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Solo Exhibition",
                                 "year":  "2019",
                                 "entry (wrap *italics* in asterisks)":  "*Immigration Forms,* Cooper Union Colonnade, 7 East 7th Street, New York, NY",
@@ -1288,6 +1396,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2023",
                                 "entry (wrap *italics* in asterisks)":  "April 29th to May 21st, *What a Time to Be Alive,* Atelier Art Gallery, 1301 N 31st St. Suite 2, Philadelphia, PA",
@@ -1295,6 +1404,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2023",
                                 "entry (wrap *italics* in asterisks)":  "February 18th to February 22nd, *Partage,* Atelier Art Gallery, 1301 N 31st St. Suite 2, Philadelphia, PA",
@@ -1302,6 +1412,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2022",
                                 "entry (wrap *italics* in asterisks)":  "January 17th to March 15th, *Baitball #2,* Palazzo San Giuseppe in Polignano a Mare, Italy",
@@ -1309,6 +1420,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2022",
                                 "entry (wrap *italics* in asterisks)":  "March 12th to May 8th, *No End in Sight,* Verge Center for the Arts (NCECA), 625 S St, Sacramento, CA",
@@ -1316,6 +1428,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2022",
                                 "entry (wrap *italics* in asterisks)":  "May 7th to June 4th, *I\u0027ll Take Care of You,* Pilot+Projects, 1719 N 5th St, Philadelphia, PA",
@@ -1323,6 +1436,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2021",
                                 "entry (wrap *italics* in asterisks)":  "March 4th to April 2nd, *Sobre/mesa,* The Clemente, 107 Suffolk St, New York, NY",
@@ -1330,6 +1444,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2019",
                                 "entry (wrap *italics* in asterisks)":  "April 12th to May 3rd, *Greenwich House Pottery Student Exhibition,* Jane Hartsook Gallery, 16 Jones Street, New York, NY",
@@ -1337,6 +1452,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2018",
                                 "entry (wrap *italics* in asterisks)":  "July 19th to July 22nd, *Patchwork,* group show, 555 West 25th Street, New York, NY",
@@ -1344,6 +1460,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2017",
                                 "entry (wrap *italics* in asterisks)":  "May 21st to June 9th, *Cooper Union End of Year Show,* 41 Cooper Square Gallery \u0026 7 East 7th Street, New York, NY",
@@ -1351,6 +1468,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2017",
                                 "entry (wrap *italics* in asterisks)":  "October 17th to 21st, *Early Show,* curated by Megan Lee and Jacob Jackmauh, 41 Cooper Square Gallery, New York, NY",
@@ -1358,6 +1476,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2017",
                                 "entry (wrap *italics* in asterisks)":  "November 28th to December 2nd, *Experimental Printmaking Show,* 7 East 7th Street, New York, NY",
@@ -1365,6 +1484,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2016",
                                 "entry (wrap *italics* in asterisks)":  "May 24th to June 12th, *Cooper Union End of Year Show Foundation Year,* 7 East 7th Street, New York, NY",
@@ -1372,6 +1492,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Selected Group Exhibitions",
                                 "year":  "2016",
                                 "entry (wrap *italics* in asterisks)":  "December 6th to 10th, *Student Papermaking Exhibition,* 7 East 7th Street, New York, NY",
@@ -1379,6 +1500,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Awards and Fellowships",
                                 "year":  "2023",
                                 "entry (wrap *italics* in asterisks)":  "Dean\u0027s Support for Student Research Award, Temple University",
@@ -1386,6 +1508,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Awards and Fellowships",
                                 "year":  "2022",
                                 "entry (wrap *italics* in asterisks)":  "Dean\u0027s Support for Student Research Award, Temple University",
@@ -1393,6 +1516,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Awards and Fellowships",
                                 "year":  "2021",
                                 "entry (wrap *italics* in asterisks)":  "University Fellowship, Temple University",
@@ -1400,6 +1524,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Awards and Fellowships",
                                 "year":  "2020",
                                 "entry (wrap *italics* in asterisks)":  "Elliot Lash Memorial Prize for excellence in sculpture",
@@ -1407,6 +1532,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Awards and Fellowships",
                                 "year":  "2020",
                                 "entry (wrap *italics* in asterisks)":  "Creative Time Emerging Artist Open Call — shortlisted",
@@ -1414,6 +1540,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Awards and Fellowships",
                                 "year":  "2019",
                                 "entry (wrap *italics* in asterisks)":  "Martin Rothenberg Travel Fellowship — Chennai, India",
@@ -1421,6 +1548,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Awards and Fellowships",
                                 "year":  "2016",
                                 "entry (wrap *italics* in asterisks)":  "SOMA+CU Summer Residency Program, Mexico City, Mexico, July",
@@ -1428,6 +1556,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Awards and Fellowships",
                                 "year":  "2016",
                                 "entry (wrap *italics* in asterisks)":  "First Year Art History Prize for an outstanding first-year essay from The Cooper Union Faculty of Humanities and Social Sciences",
@@ -1435,6 +1564,7 @@
                                 "link url":  ""
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Press",
                                 "year":  "2022",
                                 "entry (wrap *italics* in asterisks)":  "Review: No End in Sight. Erin Kaczkowski and Tom Betthauser. Appears in the December 2022 issue of Ceramics Monthly.",
@@ -1442,6 +1572,7 @@
                                 "link url":  "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/review-no-end-in-sight#"
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Press",
                                 "year":  "2021",
                                 "entry (wrap *italics* in asterisks)":  "Paolo Mentasti\u0027s post-human world: part \u0027Little Shop of Horrors,\u0027 part frontier steampunk.",
@@ -1449,6 +1580,7 @@
                                 "link url":  "https://www.doublescoop.art/paolo-mentastis-post-human-world-is-part-little-shop-of-horrors-part-frontier-steampunk/"
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Press",
                                 "year":  "2020",
                                 "entry (wrap *italics* in asterisks)":  "Cooper Union Senior Snapshots: Art 2020.",
@@ -1456,9 +1588,10 @@
                                 "link url":  "https://cooper.edu/art/news/senior-snapshots-art-2020"
                             },
                             {
+                                "show?":  "TRUE",
                                 "category":  "Media",
                                 "year":  "",
-                                "entry (wrap *italics* in asterisks)":  "resources/dogcv.mp4",
+                                "entry (wrap *italics* in asterisks)":  "https://mentasti.art/resources/dogcv.mp4",
                                 "link label":  "",
                                 "link url":  ""
                             }

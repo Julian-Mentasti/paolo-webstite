@@ -1,18 +1,20 @@
 /**
  * Google Sheets CMS Engine for Paolo Mentasti's Portfolio
  *
- * Reads all pages, navigation tabs, galleries, home random hero images,
- * amphora About bio, Contact info, and CV rows directly from a Google Sheet.
- * Supports both human-friendly headers ("Artwork Title", "Photo Link (or Drive URL)")
- * and multi-row carousels (consecutive rows with blank title append photos to the
- * artwork above, so every single photo displays a live thumbnail in Google Sheets).
- * Falls back gracefully to data/site-data.json if the sheet is private or offline.
+ * Data sources (in priority order):
+ * 1. Private Google Apps Script Web App (`config.appsScriptUrl`) — keeps the Sheet 100% private!
+ * 2. Public Google Sheets GViz CSV (`config.spreadsheetId`) — works while testing before Apps Script setup.
+ * 3. Bundled fallback (`data/site-data.json`) — ensures the site always renders even offline.
+ *
+ * Supports native `Show?` checkboxes on every artwork row, individual carousel slide row,
+ * home hero row, about paragraph, CV row, and page row.
  */
 (function () {
   'use strict';
 
   var cfg = window.SITE_CONFIG || {};
   var tabCache = {};
+  var bundlePromise = null;
   var fallbackPromise = null;
   var pagesList = [];
   var forceRefresh = /[?&]refresh=1\b/.test(window.location.search);
@@ -96,6 +98,13 @@
       }
     }
     return '';
+  }
+
+  function isRowVisible(row, keys) {
+    var val = pick(row, keys || ['show?', 'show on site?', 'visible']);
+    if (!val) return true;
+    var v = val.toLowerCase();
+    return v === 'true' || v === 'yes' || v === '1' || v === 'y';
   }
 
   function escapeHtml(str) {
@@ -194,7 +203,7 @@
   }
 
   /* ------------------------------------------------------------------------
-   * Data Layer: Live Google Sheets CSV + Session Cache + JSON Fallback
+   * Data Layer: Apps Script Web App (Private Sheet) -> GViz CSV -> Fallback
    * --------------------------------------------------------------------- */
   function loadFallbackData() {
     if (!fallbackPromise) {
@@ -216,17 +225,48 @@
       if (!raw) return null;
       var parsed = JSON.parse(raw);
       if (Date.now() - parsed.ts < cfg.cacheTtlMs) {
-        return parsed.rows;
+        return parsed.data;
       }
     } catch (e) {}
     return null;
   }
 
-  function writeSessionCache(key, rows) {
+  function writeSessionCache(key, data) {
     if (!cfg.cacheTtlMs) return;
     try {
-      sessionStorage.setItem(key, JSON.stringify({ ts: Date.now(), rows: rows }));
+      sessionStorage.setItem(key, JSON.stringify({ ts: Date.now(), data: data }));
     } catch (e) {}
+  }
+
+  function loadAppsScriptBundle() {
+    if (bundlePromise) return bundlePromise;
+
+    var cacheKey = 'paolo_apps_script_bundle';
+    var cached = readSessionCache(cacheKey);
+    if (cached && cached.tabs) {
+      bundlePromise = Promise.resolve(cached);
+      return bundlePromise;
+    }
+
+    // Simple GET with no custom headers so Google Apps Script redirects cleanly with CORS
+    bundlePromise = fetch(cfg.appsScriptUrl)
+      .then(function (res) {
+        if (!res.ok) throw new Error('Apps Script HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        if (!data || !data.tabs) throw new Error('Invalid Apps Script JSON payload');
+        writeSessionCache(cacheKey, data);
+        return data;
+      })
+      .catch(function (err) {
+        if (window.console && console.info) {
+          console.info('[CMS] Apps Script unavailable, falling back (' + err.message + ')');
+        }
+        return loadFallbackData();
+      });
+
+    return bundlePromise;
   }
 
   function fetchTab(tabName) {
@@ -234,7 +274,17 @@
       return Promise.resolve(tabCache[tabName]);
     }
 
-    var cacheKey = 'paolo_sheet_v2_' + (cfg.spreadsheetId || 'local') + '_' + tabName;
+    // Priority 1: Private Sheet via Apps Script Web App (single fast request for all tabs!)
+    if (cfg.appsScriptUrl) {
+      return loadAppsScriptBundle().then(function (bundle) {
+        var rows = normalizeRows(bundle.tabs && bundle.tabs[tabName]);
+        tabCache[tabName] = rows;
+        return rows;
+      });
+    }
+
+    // Priority 2: Direct Google Sheets GViz CSV (while sheet is shared publicly)
+    var cacheKey = 'paolo_sheet_v3_' + (cfg.spreadsheetId || 'local') + '_' + tabName;
     var cached = readSessionCache(cacheKey);
     if (cached) {
       tabCache[tabName] = cached;
@@ -431,17 +481,17 @@
   }
 
   function renderHome(mainEl, rows) {
-    var items = rows
-      .map(function (r) {
-        return {
-          image: pick(r, ['photo link (or drive url)', 'photo link', 'image']),
-          alt: pick(r, ['caption / alt text', 'caption', 'alt']),
-          creditText: pick(r, ['website credit name', 'credit_text']),
-          creditUrl: pick(r, ['website credit url', 'credit_url'])
-        };
-      });
+    var items = rows.map(function (r) {
+      return {
+        visible: isRowVisible(r, ['show?']),
+        image: pick(r, ['photo link (or drive url)', 'photo link', 'image']),
+        alt: pick(r, ['caption / alt text', 'caption', 'alt']),
+        creditText: pick(r, ['website credit name', 'credit_text']),
+        creditUrl: pick(r, ['website credit url', 'credit_url'])
+      };
+    });
 
-    var images = items.filter(function (r) { return r.image; });
+    var images = items.filter(function (r) { return r.visible && r.image; });
     var creditRow = items.find(function (r) { return r.creditText; });
 
     var chosen = images[0] || null;
@@ -472,12 +522,13 @@
   }
 
   /**
-   * Groups gallery rows into artworks:
-   * - A row with title, medium, description, or layout starts a new artwork.
-   * - Subsequent rows with blank metadata append their photo(s) to the previous artwork's carousel!
+   * Groups gallery rows into artworks and respects `Show?` checkboxes:
+   * - Unchecking `Show?` on an artwork starter row hides the entire artwork & its carousel slides.
+   * - Unchecking `Show?` on a continuation photo row hides just that single slide.
    */
   function groupGalleryRows(rows) {
     var artworks = [];
+    var hidingCurrentArtwork = false;
 
     rows.forEach(function (r) {
       var title = pick(r, ['artwork title', 'title']);
@@ -491,27 +542,32 @@
       var linkUrl = pick(r, ['extra link url', 'link url', 'link_url']);
       var imgRaw = pick(r, ['photo link (or drive url)', 'photo link', 'images', 'image']);
       var imgs = splitImages(imgRaw);
+      var shown = isRowVisible(r, ['show?']);
 
       var startsNew = Boolean(title || medium || description || layoutRaw || section || linkLabel);
-      if (!startsNew && artworks.length > 0 && imgs.length > 0) {
-        artworks[artworks.length - 1].images = artworks[artworks.length - 1].images.concat(imgs);
+      if (startsNew) {
+        hidingCurrentArtwork = !shown;
+        if (hidingCurrentArtwork) return;
+
+        artworks.push({
+          section: section,
+          title: title,
+          medium: medium,
+          description: description,
+          images: imgs,
+          layout: normalizeLayout(layoutRaw),
+          aspect: normalizeAspect(aspectRaw),
+          collapsible: isTruthy(collapsible, false),
+          linkLabel: linkLabel,
+          linkUrl: linkUrl
+        });
         return;
       }
 
-      if (!startsNew && imgs.length === 0) return;
-
-      artworks.push({
-        section: section,
-        title: title,
-        medium: medium,
-        description: description,
-        images: imgs,
-        layout: normalizeLayout(layoutRaw),
-        aspect: normalizeAspect(aspectRaw),
-        collapsible: isTruthy(collapsible, false),
-        linkLabel: linkLabel,
-        linkUrl: linkUrl
-      });
+      // Continuation carousel photo row
+      if (!hidingCurrentArtwork && shown && artworks.length > 0 && imgs.length > 0) {
+        artworks[artworks.length - 1].images = artworks[artworks.length - 1].images.concat(imgs);
+      }
     });
 
     return artworks;
@@ -631,8 +687,9 @@
   }
 
   function renderAbout(mainEl, rows) {
-    var paras = rows.map(function (r) { return pick(r, ['paragraph']); }).filter(Boolean);
-    var shapeRaw = pick(rows[0], ['bio style', 'shape']).toLowerCase();
+    var visibleRows = rows.filter(function (r) { return isRowVisible(r, ['show?']); });
+    var paras = visibleRows.map(function (r) { return pick(r, ['paragraph']); }).filter(Boolean);
+    var shapeRaw = pick(visibleRows[0] || rows[0], ['bio style', 'shape']).toLowerCase();
     var isPlain = shapeRaw.indexOf('plain') !== -1;
     var pHtml = paras.map(function (p) { return '<p>' + escapeHtml(p) + '</p>'; }).join('');
 
@@ -654,7 +711,8 @@
     var row = rows[0] || {};
     var email = pick(row, ['email display', 'email_display', 'email']);
     var note = pick(row, ['optional note', 'note']);
-    var image = pick(row, ['photo link (or drive url)', 'photo link', 'image']);
+    var showPhoto = isRowVisible(row, ['show photo?', 'show?']);
+    var image = showPhoto ? pick(row, ['photo link (or drive url)', 'photo link', 'image']) : '';
     var alt = pick(row, ['photo alt text', 'image_alt', 'alt']) || 'Contact image';
 
     var leftHtml = '<div class="contact-email">' + escapeHtml(email) + '</div>';
@@ -674,15 +732,17 @@
   }
 
   function renderCv(mainEl, rows) {
-    var normalized = rows.map(function (r) {
-      return {
-        category: pick(r, ['category']) || 'Other',
-        year: pick(r, ['year']),
-        entry: pick(r, ['entry (wrap *italics* in asterisks)', 'entry']),
-        linkLabel: pick(r, ['link label', 'link_label']),
-        linkUrl: pick(r, ['link url', 'link_url'])
-      };
-    });
+    var normalized = rows
+      .filter(function (r) { return isRowVisible(r, ['show?']); })
+      .map(function (r) {
+        return {
+          category: pick(r, ['category']) || 'Other',
+          year: pick(r, ['year']),
+          entry: pick(r, ['entry (wrap *italics* in asterisks)', 'entry']),
+          linkLabel: pick(r, ['link label', 'link_label']),
+          linkUrl: pick(r, ['link url', 'link_url'])
+        };
+      });
 
     var mediaRows = normalized.filter(function (r) {
       return r.category.toLowerCase() === 'media';
@@ -880,7 +940,7 @@
             title: title,
             type: normalizePageType(pick(r, ['page type', 'type'])),
             tab: tab,
-            visible: isTruthy(pick(r, ['show on site?', 'visible']), true),
+            visible: isRowVisible(r, ['show on site?', 'show?', 'visible']),
             favicon: pick(r, ['icon link', 'favicon']) || 'resources/amphora.png'
           };
         })
