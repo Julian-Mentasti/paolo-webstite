@@ -1,6 +1,6 @@
 # Spreadsheet CMS Guide (Paolo Mentasti Website)
 
-This branch (`spreadsheet`) powers the entire website directly from a Google Sheet—no code edits are needed to add artworks, update text, swap photos, or publish brand-new exhibition pages.
+This branch (`spreadsheet`) powers the entire website directly from a Google Sheet—with **live photo thumbnails right inside the spreadsheet**, dropdown menus, and zero code needed to edit artworks, swap photos, or add brand-new exhibition pages.
 
 ## Spreadsheet Link
 
@@ -13,37 +13,30 @@ This branch (`spreadsheet`) powers the entire website directly from a Google She
 2. Click **Share** (top-right) → under **General access**, choose **Anyone with the link** as **Viewer**.
 3. Reload the website (or visit `?refresh=1` to bypass the 2-minute session cache immediately).
 
-*(Until the sheet is shared publicly, or if Google Sheets is temporarily unreachable, the site automatically falls back to `data/site-data.json` so nothing ever breaks.)*
+*(Until it is shared publicly, or if Google Sheets is offline, the site automatically falls back to `data/site-data.json`.)*
 
 ## How Paolo Updates the Website
 
-### Add a New Artwork or Carousel
-Open any gallery tab (e.g., `Heaven` or `Immigration Forms`) and add a new row:
-- **`images`**: Paste **one** image path or Google Drive link for a single static artwork, or put **multiple images on separate lines** (`Alt+Enter` / `Option+Enter` inside the cell) to automatically create an arrow-driven carousel.
-- **`title`**, **`medium`**, **`description`**: Standard artwork caption (blank line inside `description` starts a new paragraph).
-- **`section`** *(optional)*: Group works under subsections like `Sculpture`, `Drawing`, `Photo`—the sidebar sublinks and mobile section bar appear automatically.
-- **`layout`** *(optional)*: `side` (default), `narrow` (tall portrait piece beside caption), `stacked` (full-width photo above caption), or `thanks`.
-- **`aspect`** *(optional)*: `standard` (4:3), `wide` (3:2), or `portrait` (3:4).
-- **`link_label` / `link_url`** *(optional)*: Video or PDF handout link.
-- **`collapsible`** *(optional)*: Set to `yes` for a `read more / read less` toggle on long essays.
+### Why Photos Use Live Formula Thumbnails (Not Copy-Pasted Images)
+Google Sheets does not allow external websites to read images pasted directly via *Insert → Image in cell*. Instead, every image row has a **`Photo`** column that automatically renders the real photograph right inside Google Sheets from the **`Photo Link (or Drive URL)`** column—so Paolo sees every single artwork photo visually while the live website loads full-resolution images reliably.
 
-### Use Photos from Google Drive
+### Add a Photo from Google Drive
 1. Upload the photo to Google Drive.
 2. Right-click → **Share** → **Anyone with the link (Viewer)** → **Copy link**.
-3. Paste the link directly into the `images` cell. The website automatically converts Drive links (`drive.google.com/file/d/...`) into fast direct image URLs.
+3. Paste that link into **`Photo Link (or Drive URL)`**. Both the spreadsheet thumbnail and the website update automatically!
 
-### Add a Brand-New Exhibition Page (New Tab!)
-1. In Google Sheets, duplicate an existing gallery tab (like `Heaven`) and rename it (e.g., `New Show 2027`).
-2. Add one row to the **`Pages`** tab:
-   - `slug`: URL slug (e.g. `new-show-2027`)
-   - `title`: Sidebar label (e.g. `New Show 2027`)
-   - `type`: `gallery`
-   - `tab`: Exact tab name (`New Show 2027`)
-   - `visible`: `yes` (set to `no` to hide without deleting)
-   - `favicon`: `resources/amphora.png`
+### Add an Artwork or Multi-Photo Carousel
+In any exhibition tab (`Heaven`, `Immigration Forms`, or any new tab):
+- **New artwork (tinted row):** Fill in `Artwork Title`, `Medium`, `Description`, `Photo Link (or Drive URL)`, and pick options from the `Layout` / `Frame Shape` / `Read More?` dropdowns.
+- **Additional carousel slides (white rows directly below):** Insert a row underneath the artwork, paste the next photo URL in `Photo Link (or Drive URL)`, and **leave `Artwork Title` blank**. The spreadsheet immediately displays its thumbnail and the website automatically groups it into the artwork's static arrow-driven carousel!
+
+### Add a Brand-New Exhibition Page (New Tab)
+1. Right-click the `Heaven` tab → **Duplicate** → rename it (e.g., `New Show 2027`).
+2. Add one row in the **`Pages`** tab with `Page Name`, `Page Type = Exhibition Gallery`, `Spreadsheet Tab = New Show 2027`, `Show on Site? = Yes`, and a short `URL Slug` (e.g., `new-show-2027`).
 
 ### Other Tabs
-- **`Home`**: Add/remove rows to control which artworks appear randomly on the home page.
-- **`About`**: One row per paragraph. Keep `shape = amphora` on the first row for the vase silhouette, or change to `plain` for a standard text column.
-- **`Contact`**: Update email text, optional note, or photo.
-- **`CV`**: Add rows with `category`, `year`, `entry`, and optional `link_label` / `link_url`. Wrap exhibition titles in `*asterisks*` to italicize them. Keep the `Media` row for the sidebar video.
+- **`Start Here`**: Built-in plain-English cheat sheet right inside the spreadsheet.
+- **`Home`**: Add/remove rows to control the random home-page hero photo pool (each row shows its real photo thumbnail).
+- **`About`**: One row per paragraph; pick `Amphora Vase` or `Plain Column` from the `Bio Style` dropdown.
+- **`Contact`**: Update email text, optional note, or photo link (with live thumbnail preview).
+- **`CV`**: Add rows under any category; wrap exhibition titles in `*asterisks*` for italics. Keep the `Media` row for the sidebar video.
