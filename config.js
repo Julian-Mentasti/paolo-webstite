@@ -11,7 +11,7 @@
  * Tip: Append ?refresh=1 to any URL to bypass the 2-minute session cache immediately.
  */
 window.SITE_CONFIG = {
-  appsScriptUrl: '',
+  appsScriptUrl: 'https://script.google.com/macros/s/AKfycbx47CVooGYacLs60YKEMRY1t4NWVIV2D18oPROjWHq34hFjKtrWh7_IpqGvdoOWNqOV/exec',
   spreadsheetId: '18mxcIScAbgnPS9f8qNUgf-GWGcBgmnMfETlUSTmNaKE',
   pagesTab: 'Pages',
   fallbackDataUrl: 'data/site-data.json',
