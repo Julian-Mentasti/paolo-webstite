@@ -382,12 +382,55 @@
     });
   }
 
+  /* ------------------------------------------------------------------------
+   * 6. Amphora Text Fitter (About page — keeps text filling from rim to foot)
+   * --------------------------------------------------------------------- */
+  function initAmphoraFit() {
+    var vessel = document.querySelector('[data-amphora]');
+    if (!vessel) return;
+
+    function lastParagraphBottom() {
+      var paras = vessel.querySelectorAll('p');
+      if (!paras.length) return 0;
+      var lastP = paras[paras.length - 1];
+      return lastP.getBoundingClientRect().bottom - vessel.getBoundingClientRect().top;
+    }
+
+    function fit() {
+      var low = 420;
+      var high = 1400;
+      // Binary search for the smallest height where the final paragraph ends inside the foot
+      for (var i = 0; i < 12; i++) {
+        var mid = Math.round((low + high) * 0.5);
+        vessel.style.height = mid + 'px';
+        var bottom = lastParagraphBottom();
+        if (bottom > mid - 2) {
+          low = mid;
+        } else {
+          high = mid;
+        }
+      }
+      vessel.style.height = high + 'px';
+    }
+
+    fit();
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(fit);
+    }
+    var resizeTimer = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(fit, 80);
+    });
+  }
+
   function init() {
     initMobileNav();
     initScrollSpy();
     initCarousels();
     initReadMore();
     initLightbox();
+    initAmphoraFit();
   }
 
   if (document.readyState === 'loading') {

@@ -159,8 +159,11 @@ ul {
 }
 
 .home-hero img {
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 78vh;
   height: auto;
+  object-fit: contain;
 }
 
 .site-credit {
@@ -423,6 +426,59 @@ ul {
 
 .text-column p {
   margin: 0 0 1.2em;
+}
+
+/* Amphora-shaped concrete text on About page */
+.amphora-stage {
+  max-width: 620px;
+  padding: 6px 0 24px;
+}
+
+.amphora-vessel {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  height: 760px;
+  margin: 0 auto;
+  font-size: 1rem;
+  line-height: 1.46;
+  text-align: justify;
+  text-align-last: center;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
+.amphora-vessel p {
+  margin: 0 0 0.65em;
+}
+
+.amphora-vessel p:last-of-type {
+  margin-bottom: 0;
+}
+
+.amphora-wall {
+  width: 50%;
+  height: 100%;
+}
+
+.amphora-wall--left {
+  float: left;
+  shape-outside: polygon(
+    0% 0%, 46% 0%, 48% 4%, 66% 7%, 67% 13%, 62% 18%,
+    38% 23%, 16% 29%, 4% 36%, 0% 44%, 5% 53%,
+    18% 62%, 36% 71%, 56% 80%, 72% 87%, 70% 91%,
+    48% 95%, 44% 100%, 0% 100%
+  );
+}
+
+.amphora-wall--right {
+  float: right;
+  shape-outside: polygon(
+    100% 0%, 54% 0%, 52% 4%, 34% 7%, 33% 13%, 38% 18%,
+    62% 23%, 84% 29%, 96% 36%, 100% 44%, 95% 53%,
+    82% 62%, 64% 71%, 44% 80%, 28% 87%, 30% 91%,
+    52% 95%, 56% 100%, 100% 100%
+  );
 }
 
 .contact-grid {
@@ -821,6 +877,16 @@ ul {
   .cv-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 24px;
+  }
+
+  .amphora-stage {
+    padding: 4px 0 16px;
+  }
+
+  .amphora-vessel {
+    max-width: 100%;
+    font-size: 0.875rem;
+    line-height: 1.4;
   }
 
   .cv-video-wrap {

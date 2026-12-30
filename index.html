@@ -43,7 +43,34 @@
 
       <main class="main-content">
         <div class="home-hero">
-          <img class="artwork-img" src="ice/we have one enemy and that is ice 01.jpg" alt="We have one enemy and that is ice" decoding="async">
+          <img id="hero-image" class="artwork-img" alt="Paolo Mentasti artwork" decoding="async">
+          <noscript>
+            <img class="artwork-img" src="random/heaven-vases.jpg" alt="Heaven is under our feet as well as over our heads">
+          </noscript>
+          <script src="random/images.js"></script>
+          <script>
+            (function () {
+              var list = window.RANDOM_HERO_IMAGES;
+              var img = document.getElementById('hero-image');
+              if (!img || !Array.isArray(list) || list.length === 0) return;
+
+              var lastSrc = '';
+              try {
+                lastSrc = sessionStorage.getItem('paolo_last_hero') || '';
+              } catch (e) {}
+
+              var pool = list.length > 1
+                ? list.filter(function (item) { return item.src !== lastSrc; })
+                : list;
+              var choice = pool[Math.floor(Math.random() * pool.length)];
+
+              img.src = choice.src;
+              img.alt = choice.alt || 'Paolo Mentasti artwork';
+              try {
+                sessionStorage.setItem('paolo_last_hero', choice.src);
+              } catch (e) {}
+            })();
+          </script>
           <p class="site-credit">
             Website by <a href="https://www.mentasti.net" target="_blank" rel="noopener">Julian Mentasti Meza</a>
           </p>
